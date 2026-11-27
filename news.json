@@ -1,7 +1,14 @@
 {
   "_comment": "Auto-généré par dkz-announcements depuis le Discord DARKZONE. Ne pas éditer à la main.",
-  "_updated": "2026-11-27T10:28:53.601Z",
+  "_updated": "2026-11-27T18:08:18.103Z",
   "items": [
+    {
+      "date": "27 Nov · 19h08",
+      "channel": "annonces",
+      "title": "🔧 **MAINTENANCE TERMINÉE — Retour en jeu**",
+      "text": "Désolés pour la coupure. Deux soucis combinés : le mod **Community Online Tools** a reçu une refonte majeure (14 oct) incompatible avec son extension **Terje-Compatibility-COT** (retirée du Workshop par son auteur), et la version corrective de COT (`2026.11.271636`) n'est sortie qu'aujourd'hui à 16h42.\n**Actions prises :**\n• COT mis à jour côté serveur\n• `@Terje-Compatibility-COT` désactivé jusqu'au retour d'une version compatible (veille auto active)\n**Impact pour vous :** aucun côté gameplay. Les mods Terje de base (Medical, Core, Skills) restent 100% actifs. Seule l'intégration croisée des menus COT sur objets Terje est inactive.\nMerci pour votre patience. Retour en jeu, survivants.\n_— Staff DARKZONE GENESYS_ <@&1565343194479337472>",
+      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1575936305089482773"
+    },
     {
       "date": "24 Nov · 18h02",
       "channel": "annonces",
@@ -64,13 +71,6 @@
       "title": "19 Nov · 12h20",
       "text": "(message sans texte)",
       "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1572934698320142347"
-    },
-    {
-      "date": "19 Nov · 12h20",
-      "channel": "annonces",
-      "title": "🎁 Récompenses de Vote — Système automatisé opérationnel !",
-      "text": "@everyone Votez pour le serveur, recevez du loot in-game. Entièrement automatique. 👇\n📝 3 étapes simples\n1️⃣ Voter (1x toutes les 2h) →https://discord.com/channels/1489175910551781436/1572197198890934272\n2️⃣ Cumulez des points pour débloquer les paliers (reset le 1er de chaque mois).\n3️⃣ Réclamer dans le salon #votes → clic 🎁 Réclamer → choisissez le palier débloqué.\n🟢 En jeu → loot reçu en 15s max (inventaire ou à vos pieds si plein)\n🔴 Hors jeu → loot reçu au prochain spawn\n🏆 Paliers\n🥉  1v  → 2× Bandages          🥈  55v → Couteau de chasse\n🥉  5v  → Trousse couture      🥈  75v → Morphine + Saline IV\n🥉 10v  → Trousse cuir         🥈 100v → Sac Hunter\n🥉 20v  → 2× Pénicilline       🥇 130v → Veste hiver + gants\n🥈 35v  → Désinfectant + Antidouleur\n🥇 160v → Fusil IZH43 + munitions\n🥇 195v → MP133 Pump + 30 munitions\n💎 230v → Set vêtements hiver complet\n🏆 270v → JACKPOT : MP133 + Optique + 40 munitions + trousse premium\n⚙️ Transparence\nLe bot interroge l’API publique top-serveurs toutes les 15 min, vérifie votre identité via CFTools (pseudo ↔ Steam ID), et le mod serveur (@DKZVoteRewards) livre vos items en jeu. Aucune donnée perso stockée. Tout est loggé.\n❓ Questions fréquentes\nPseudo différent entre top-serveurs et in-game ? → Ticket admin, on crée un alias.\nRien reçu après 1 min ? → Ticket avec votre pseudo RP + palier.\nInventaire plein ? → Les items sont à vos pieds, regardez par terre.\nReset ? → 1er de chaque mois, pensez à claim avant !",
-      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1572934625628520479"
     }
   ]
 }
