@@ -1,7 +1,14 @@
 {
   "_comment": "Auto-généré par dkz-announcements depuis le Discord DARKZONE. Ne pas éditer à la main.",
-  "_updated": "2026-11-27T18:09:43.552Z",
+  "_updated": "2026-11-27T21:39:26.690Z",
   "items": [
+    {
+      "date": "27 Nov · 22h39",
+      "channel": "annonces",
+      "title": "☣️ DARKZONE GENESYS RP",
+      "text": "## LAUNCHER OFFICIEL | VERSION 1.8.3\n**UNE NOUVELLE PORTE D'ENTRÉE VERS ANTORIA.**\n@everyone\nSurvivants, DARKZONE franchit une nouvelle étape dans son développement.\nNotre launcher officiel passe aujourd'hui en version stable. Développé sur mesure pour notre communauté, il centralise désormais tout ce dont vous avez besoin pour rejoindre l'aventure GENESYS.\nTerminé les manipulations interminables, les vérifications manuelles et les galères du Workshop.\n**Un launcher. Un clic. Une destination : ANTORIA.** https://github.com/EVconsult/darkzone-launcher-releases/releases/latest/download/DARKZONE-Launcher-Setup.exe\n━━━━━━━━━━━━━━━━━━━━━━\n🎮 **CONNEXION DIRECTE**\nLancement automatique de Steam, initialisation de BattlEye et connexion au serveur DARKZONE. Plus besoin de passer par le launcher traditionnel de DayZ.\n🔄 **MISES À JOUR AUTOMATIQUES**\nLe launcher évolue avec DARKZONE. Chaque nouvelle version s'installe automatiquement au démarrage, sans intervention de votre part.\n📡 **ANTORIA SOUS SURVEILLANCE**\nAccédez en temps réel aux informations du serveur :\n- Nombre de survivants connectés\n- Ping et disponibilité du serveur\n- Cycle jour/nuit\n- Temps de fonctionnement et prochain redémarrage\n- Pic de fréquentation sur 24 heures\n- Statut de votre whitelist\n📰 **RESTEZ CONNECTÉS À DARKZONE**\nLes annonces officielles de notre Discord sont directement intégrées au launcher. Actualités, événements et évolutions du serveur restent accessibles, même lorsque Discord est fermé.\n🎞️ **GENESYS : 100 ANS APRÈS L'APOCALYPSE**\nDès votre premier lancement, plongez dans le prologue de notre univers. Découvrez les origines d'un monde dont vous ne connaissez encore qu'une infime partie.\nLes anciens pourront retrouver cette vidéo à tout moment depuis l'onglet LORE.\n🧩 **GESTION INTELLIGENTE DES MODS**\nLe launcher vérifie automatiquement les mods nécessaires à votre connexion et vous signale ceux qui sont manquants avant votre départ pour Antoria.\n━━━━━━━━━━━━━━━━━━━━━━\nDARKZONE ne se résume pas à un serveur DayZ.\nC'est un univers, une histoire en perpétuelle évolution, une communauté et désormais un environnement entièrement dédié à votre expérience de jeu.\nNous continuons à développer nos propres outils pour vous permettre de vous concentrer sur l'essentiel : **votre aventure, votre immersion, votre Roleplay.**\n**LAUNCHER GENESYS v1.8.3**\n🟢 VERSION STABLE DISPONIBLE\n**INITIALISATION TERMINÉE.**\n**DESTINATION : ANTORIA.**\n**À VOUS DE JOUER.**\n🐦‍⬛ **DARKZONE GENESYS RP**\n*La fin du monde n'était que le commencement de votre histoire.*",
+      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1575989441468571698"
+    },
     {
       "date": "27 Nov · 19h08",
       "channel": "annonces",
@@ -64,13 +71,6 @@
       "title": "🚨 **ARRÊT SERVEUR DANS 2 MINUTES**",
       "text": "Bonjour à tous — on a identifié la cause du crash de 16:21 et on déploie le correctif tout de suite.\n➡️ **Mettez-vous à l'abri en intérieur** (bâtiment, base) pour éviter toute perte en cas de disconnect brutal\n➡️ Downtime estimée : 2minutes\nMerci de votre patience, on vous rouvre dès que c'est bon.\n— Le Staff <@&1565343194479337472>",
       "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1573361799078740053"
-    },
-    {
-      "date": "19 Nov · 12h20",
-      "channel": "annonces",
-      "title": "19 Nov · 12h20",
-      "text": "(message sans texte)",
-      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1572934698320142347"
     }
   ]
 }
