@@ -1,7 +1,15 @@
 {
   "_comment": "Auto-généré par dkz-announcements depuis le Discord DARKZONE. Ne pas éditer à la main.",
-  "_updated": "2026-11-27T21:39:32.792Z",
+  "_updated": "2026-11-27T21:40:29.668Z",
   "items": [
+    {
+      "date": "27 Nov · 22h40",
+      "channel": "annonces",
+      "title": "27 Nov · 22h40",
+      "text": "(message sans texte)",
+      "image": "https://cdn.discordapp.com/attachments/1491114626560294963/1575989704266879107/fdbfa1a6-4c37-43db-bac7-cc79b4bb78ff.png?ex=6b0b4a49&is=6b09f8c9&hm=240346e24fe3eace5aae8a07f7067a2d8fbe97ea5367089fbe96adf1b7c412ba&",
+      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1575989704543834122"
+    },
     {
       "date": "27 Nov · 22h39",
       "channel": "annonces",
@@ -64,13 +72,6 @@
       "title": "✅ **SERVEUR ONLINE**",
       "text": "Correctif appliqué, le serveur est de retour.\nBonne reprise à tous, et n'hésitez pas à signaler tout comportement bizarre.\n— Le Staff <@&1565343194479337472>",
       "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1573362639462076568"
-    },
-    {
-      "date": "20 Nov · 16h38",
-      "channel": "annonces",
-      "title": "🚨 **ARRÊT SERVEUR DANS 2 MINUTES**",
-      "text": "Bonjour à tous — on a identifié la cause du crash de 16:21 et on déploie le correctif tout de suite.\n➡️ **Mettez-vous à l'abri en intérieur** (bâtiment, base) pour éviter toute perte en cas de disconnect brutal\n➡️ Downtime estimée : 2minutes\nMerci de votre patience, on vous rouvre dès que c'est bon.\n— Le Staff <@&1565343194479337472>",
-      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1573361799078740053"
     }
   ]
 }
