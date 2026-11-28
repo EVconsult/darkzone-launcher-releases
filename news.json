@@ -1,7 +1,14 @@
 {
   "_comment": "Auto-généré par dkz-announcements depuis le Discord DARKZONE. Ne pas éditer à la main.",
-  "_updated": "2026-11-28T08:49:21.616Z",
+  "_updated": "2026-11-28T09:38:59.829Z",
   "items": [
+    {
+      "date": "28 Nov · 10h38",
+      "channel": "annonces",
+      "title": "🔥 MAJ LAUNCHER DARKZONE v1.8.6",
+      "text": "Refonte visuelle complète du launcher — on a harmonisé toute la palette pour un rendu plus pro et plus lisible.\n✨ Ce qui change :\n• Nouvelle palette : rouge DKZ pour l'action, cyan électrique pour le statut/online, doré chaud pour le lore\n• Halo du logo en cyan holographique\n• Fin de l'orange criard dans la page LORE — ambiance plus sobre/mature\n• Statut serveur, mods, Radio Zénit, waveform : tout en cyan\n• Nouveau texte d'accroche sur l'accueil (thème GENESYS)\n• 2 nouvelles vidéos dispos dans l'onglet LORE : Chapitre 1 — Les origines + ANTORIA 2100\n• Bouton \"Rejoindre le vocal\" dans l'onglet Communauté → ouvre direct Discord sur le salon 🔊 En jeu\n📥 Comment MAJ ?\nRelance le launcher — il se met à jour tout seul. Sinon télécharge la v1.8.6 sur le site DKZ.\n⚠️ Note dev : la connexion auto-vocale (sans cliquer dans Discord) arrive dans une prochaine MAJ — nécessite une intégration RPC Discord qu'on a préparée mais pas encore livrée. <@&1565343194479337472>",
+      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1576170522113216694"
+    },
     {
       "date": "28 Nov · 09h47",
       "channel": "annonces",
@@ -65,13 +72,6 @@
       "title": "<@&1565343194479337472> serveur ON 🟢",
       "text": "<@&1565343194479337472> serveur ON 🟢",
       "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1574004897421074483"
-    },
-    {
-      "date": "22 Nov · 11h05",
-      "channel": "annonces",
-      "title": "re arret serveur Pacth mod <@&1565343194479337472>",
-      "text": "re arret serveur Pacth mod <@&1565343194479337472>",
-      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1574002954422456443"
     }
   ]
 }
