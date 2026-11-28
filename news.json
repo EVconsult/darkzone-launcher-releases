@@ -1,7 +1,14 @@
 {
   "_comment": "Auto-généré par dkz-announcements depuis le Discord DARKZONE. Ne pas éditer à la main.",
-  "_updated": "2026-11-28T08:43:40.047Z",
+  "_updated": "2026-11-28T08:47:28.433Z",
   "items": [
+    {
+      "date": "28 Nov · 09h47",
+      "channel": "annonces",
+      "title": "🔄 **MAJ LAUNCHER DARKZONE v1.8.4**",
+      "text": "Survivants, nouvelle version du launcher déployée.\n**▸ Ce qui change :**\nLe mod **@Terje-Compatibility-COT** est de retour dans la liste des mods requis (voir annonce précédente — nouveau Workshop ID). Le launcher va détecter si le mod manque dans vos abonnements Steam et vous guidera pour l'abonner en 1 clic depuis la page **Mods & Workshop**.\n**▸ Comment MAJ :**\nRien à faire. Ouvrez simplement votre launcher DARKZONE — l'auto-update détecte la v1.8.4, télécharge en arrière-plan, et vous propose un redémarrage. **~15 secondes max.**\n**▸ Si vous n'avez pas encore le launcher :**\nTéléchargez-le ici (lien officiel, toujours la dernière version) :\n`https://github.com/EVconsult/darkzone-launcher-releases/releases/latest/download/DARKZONE-Launcher-Setup.exe`\n**▸ Problème de connexion après MAJ ?**\nVérifiez dans la page **Mods** du launcher que tous les mods sont à ✓. S'il reste du rouge, cliquez sur le mod pour l'abonner. Si ça persiste, ouvrez un ticket #tickets-staff.\nBonne partie.\n_— Staff DARKZONE GENESYS_ <@&1565343194479337472>",
+      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1576157556349476925"
+    },
     {
       "date": "28 Nov · 09h43",
       "channel": "annonces",
@@ -65,13 +72,6 @@
       "title": "re arret serveur Pacth mod <@&1565343194479337472>",
       "text": "re arret serveur Pacth mod <@&1565343194479337472>",
       "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1574002954422456443"
-    },
-    {
-      "date": "22 Nov · 10h59",
-      "channel": "annonces",
-      "title": "🔧 **MAJ MODS SERVEUR** @everyone",
-      "text": "Plusieurs mods viennent d'être mis à jour côté serveur ✅\nPensez à **MAJ votre launcher** pour récupérer les nouvelles versions avant de reco 🎮\nBon jeu 🙏",
-      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1574001465876553832"
     }
   ]
 }
