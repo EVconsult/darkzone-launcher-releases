@@ -1,7 +1,14 @@
 {
   "_comment": "Auto-généré par dkz-announcements depuis le Discord DARKZONE. Ne pas éditer à la main.",
-  "_updated": "2026-11-28T09:39:33.154Z",
+  "_updated": "2026-11-28T16:54:13.712Z",
   "items": [
+    {
+      "date": "28 Nov · 17h54",
+      "channel": "annonces",
+      "title": "🔧 FIX RÉCOMPENSES DE VOTE — PALIER 7 (et 13)",
+      "text": "Survivants,\nCertains d'entre vous ont voté pour le serveur, atteint le palier 7 (75 votes — Morphine + Saline IV), cliqué sur \"Réclamer\"… et n'ont rien reçu en jeu. C'est confirmé : il y avait un bug.\n🔍 Ce qui s'est passé :\nLes récompenses médicales du palier 7 (et du palier 13 JACKPOT) utilisaient les items DayZ vanilla (Morphine, SalineBag). Problème : sur notre map Antoria, avec Terje-Medicine et l'univers S.T.A.L.K.E.R., ces items ne sont pas spawnables. Le bot envoyait bien l'ordre de livraison, mais le jeu générait du vide → vos slots restaient vides sans erreur visible.\n✅ Ce qui est corrigé (grille v3) :\n› Morphine → Stalker_Morphine (univers S.T.A.L.K.E.R., cohérent lore DKZ)\n› SalineBag → SalineBagIV (version prête à perfusion)\n🎁 5 joueurs identifiés et déjà re-crédités automatiquement :\n<@439403295727943682>  · <@213415082690871296>  <@1297937059708932200> · <@259709787371995136>  · <@687658687896092692>\n→ Reconnectez-vous au serveur, vos items apparaîtront directement dans votre inventaire au spawn (ou au sol si inventaire plein).\n⚠️ Vous pensez être concerné aussi ?\nSi vous avez atteint le palier 7 (75 votes) ou le palier 13 (JACKPOT — 270 votes) sans rien recevoir in-game depuis le lancement du système, ouvrez un ticket — on vérifie dans la DB et on vous ré-injecte.\n🙏 Merci à tous pour votre patience et vos votes — c'est grâce à ça qu'on remonte dans le classement top-serveurs et qu'on continue de faire vivre Antoria. Les autres paliers (1-6, 8-12) fonctionnent nickel, donc continuez de voter sans crainte 🩸\n— L'équipe DARKZONE GENESYS <@&1565343194479337472>",
+      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1576280052100898999"
+    },
     {
       "date": "28 Nov · 10h38",
       "channel": "annonces",
@@ -28,7 +35,7 @@
       "channel": "annonces",
       "title": "27 Nov · 22h40",
       "text": "(message sans texte)",
-      "image": "https://cdn.discordapp.com/attachments/1491114626560294963/1575989704266879107/fdbfa1a6-4c37-43db-bac7-cc79b4bb78ff.png?ex=6b0b4a49&is=6b09f8c9&hm=240346e24fe3eace5aae8a07f7067a2d8fbe97ea5367089fbe96adf1b7c412ba&",
+      "image": "https://cdn.discordapp.com/attachments/1491114626560294963/1575989704266879107/fdbfa1a6-4c37-43db-bac7-cc79b4bb78ff.png?ex=6b0bf309&is=6b0aa189&hm=ff83ac5a6eb66e301a33bcff776a9f5ec40466f268426263f9f561181c6abda8&",
       "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1575989704543834122"
     },
     {
@@ -65,13 +72,6 @@
       "title": "@everyone 🔧 **RESTART SERVEUR 2 MIN — MAJ MOD**",
       "text": "Mise à jour de **RUSForma_vehicles** côté serveur.\n⚠️ Serveur down ~2 min pour appliquer\n🎮 Pensez à **MAJ votre launcher** avant de reco (sinon version mismatch)\n🎒 Planquez-vous et déco propre\nMerci 🙏",
       "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1574485619730817106"
-    },
-    {
-      "date": "22 Nov · 11h13",
-      "channel": "annonces",
-      "title": "<@&1565343194479337472> serveur ON 🟢",
-      "text": "<@&1565343194479337472> serveur ON 🟢",
-      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1574004897421074483"
     }
   ]
 }
