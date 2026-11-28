@@ -1,7 +1,14 @@
 {
   "_comment": "Auto-généré par dkz-announcements depuis le Discord DARKZONE. Ne pas éditer à la main.",
-  "_updated": "2026-11-27T21:40:36.301Z",
+  "_updated": "2026-11-28T08:43:35.261Z",
   "items": [
+    {
+      "date": "28 Nov · 09h43",
+      "channel": "annonces",
+      "title": "🔧 **MAJ MOD — @Terje-Compatibility-COT de retour**",
+      "text": "Survivants,\nL'extension **Terje Compatibility COT** est de nouveau disponible sur le Steam Workshop (nouvelle version compatible avec la refonte majeure de COT). Elle a été remise côté serveur, l'intégration croisée entre les mods **Terje** (Medical, Core, Skills, Start Screen) et **Community Online Tools** est à nouveau active.\n**▸ Pour vous, rien à faire si :**\nVous utilisez le **Launcher DARKZONE v1.8.4** — il détectera automatiquement le mod manquant et vous proposera de l'abonner en 1 clic.\n**▸ Si vous passez par DZSA Launcher ou Steam direct :**\nAbonnez-vous manuellement au nouveau mod ici :\n`https://steamcommunity.com/sharedfiles/filedetails/?id=3649959707`\n⚠️ **Attention :** c'est un **nouveau Workshop ID** (3649959707). L'ancien (3359677479) a été retiré du Workshop par son auteur. Si vous aviez encore l'ancienne version dans vos abonnements, désabonnez-la pour éviter tout conflit.\n**▸ Lancement du jeu :**\nDémarrez le launcher DARKZONE (ou DZSA), laissez-le vérifier les mods, cliquez JOUER. Le serveur accepte les connexions normalement.\nBonne partie, <@&1565343194479337472> .\n_— Staff DARKZONE GENESYS_",
+      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1576156578241970348"
+    },
     {
       "date": "27 Nov · 22h40",
       "channel": "annonces",
@@ -65,13 +72,6 @@
       "title": "🔧 **MAJ MODS SERVEUR** @everyone",
       "text": "Plusieurs mods viennent d'être mis à jour côté serveur ✅\nPensez à **MAJ votre launcher** pour récupérer les nouvelles versions avant de reco 🎮\nBon jeu 🙏",
       "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1574001465876553832"
-    },
-    {
-      "date": "20 Nov · 16h41",
-      "channel": "annonces",
-      "title": "✅ **SERVEUR ONLINE**",
-      "text": "Correctif appliqué, le serveur est de retour.\nBonne reprise à tous, et n'hésitez pas à signaler tout comportement bizarre.\n— Le Staff <@&1565343194479337472>",
-      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1573362639462076568"
     }
   ]
 }
