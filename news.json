@@ -1,7 +1,14 @@
 {
   "_comment": "Auto-généré par dkz-announcements depuis le Discord DARKZONE. Ne pas éditer à la main.",
-  "_updated": "2026-11-29T08:31:36.719Z",
+  "_updated": "2026-11-29T15:57:57.727Z",
   "items": [
+    {
+      "date": "29 Nov · 16h57",
+      "channel": "annonces",
+      "title": "📢 Serveur a crashé, c'est reparti !",
+      "text": "Si tu attendais des items de vote qui ne t'étaient pas arrivés,\nreconnecte-toi et ils devraient spawn dans ton inventaire\n(ou à tes pieds si plein). Désolé pour le dérangement 🙏 <@&1565343194479337472>",
+      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1576628279908241470"
+    },
     {
       "date": "29 Nov · 09h31",
       "channel": "annonces",
@@ -42,7 +49,7 @@
       "channel": "annonces",
       "title": "27 Nov · 22h40",
       "text": "(message sans texte)",
-      "image": "https://cdn.discordapp.com/attachments/1491114626560294963/1575989704266879107/fdbfa1a6-4c37-43db-bac7-cc79b4bb78ff.png?ex=6b0c9bc9&is=6b0b4a49&hm=ae45670a8fc9c93a9a57a3e36db84302bea127d2aaf2d391e54a23e658b75643&",
+      "image": "https://cdn.discordapp.com/attachments/1491114626560294963/1575989704266879107/fdbfa1a6-4c37-43db-bac7-cc79b4bb78ff.png?ex=6b0d4489&is=6b0bf309&hm=12ad2edac6ec5f19e3931293d032ef8486449a951da37cfcef87d57ecda0a90b&",
       "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1575989704543834122"
     },
     {
@@ -65,13 +72,6 @@
       "title": "<@&1565343194479337472>",
       "text": "🔧 **MAJ MODS APPLIQUÉES — SERVEUR ON** ✅\nDeux mods updatés côté serveur :\n🐺 **SMCS Mutants** → fix perf majeur (plus de freeze/stutter en combat mutant)\n🚙 **RUSForma Vehicles** → fix slots d'inventaire + VBL flottant remis\n👉 **Relancez votre launcher DZSA** pour télécharger les MAJ, puis reconnectez-vous.\nBon jeu les survivants 🎮",
       "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1574832607206711489"
-    },
-    {
-      "date": "23 Nov · 19h13",
-      "channel": "annonces",
-      "title": "SERVEUR ON🟢",
-      "text": "SERVEUR ON🟢",
-      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1574488013143015475"
     }
   ]
 }
