@@ -1,7 +1,14 @@
 {
   "_comment": "Auto-généré par dkz-announcements depuis le Discord DARKZONE. Ne pas éditer à la main.",
-  "_updated": "2026-11-29T15:58:05.005Z",
+  "_updated": "2026-11-29T16:10:45.181Z",
   "items": [
+    {
+      "date": "29 Nov · 17h10",
+      "channel": "annonces",
+      "title": "📢 @everyone — MAINTENANCE SERVEUR",
+      "text": "⚠️ Le serveur va redémarrer dans quelques minutes pour appliquer plusieurs correctifs importants :\n🔧 Au programme :\n• Correction du bot vote-rewards (certains items n'étaient plus livrés in-game depuis quelques jours — tout sera débloqué au retour)\n• Ajustement d'équilibrage sur les mutants Snork\n• Ajouts discrets côté loot pour préparer une nouveauté à venir 👀\n⏱️ Indisponibilité estimée : 5 minutes\n💡 Si tu as cliqué \"Réclamer\" récemment sur ton coffre vote et n'as rien reçu en jeu, **reconnecte-toi dès le retour** et tes items spawneront dans ton inventaire (ou à tes pieds si plein).\nMerci de votre patience 🙏\nL'équipe DARKZONE",
+      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1576631498982039574"
+    },
     {
       "date": "29 Nov · 16h57",
       "channel": "annonces",
@@ -65,13 +72,6 @@
       "title": "🔧 **MAINTENANCE TERMINÉE — Retour en jeu**",
       "text": "Désolés pour la coupure. Deux soucis combinés : le mod **Community Online Tools** a reçu une refonte majeure (14 oct) incompatible avec son extension **Terje-Compatibility-COT** (retirée du Workshop par son auteur), et la version corrective de COT (`2026.11.271636`) n'est sortie qu'aujourd'hui à 16h42.\n**Actions prises :**\n• COT mis à jour côté serveur\n• `@Terje-Compatibility-COT` désactivé jusqu'au retour d'une version compatible (veille auto active)\n**Impact pour vous :** aucun côté gameplay. Les mods Terje de base (Medical, Core, Skills) restent 100% actifs. Seule l'intégration croisée des menus COT sur objets Terje est inactive.\nMerci pour votre patience. Retour en jeu, survivants.\n_— Staff DARKZONE GENESYS_ <@&1565343194479337472>",
       "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1575936305089482773"
-    },
-    {
-      "date": "24 Nov · 18h02",
-      "channel": "annonces",
-      "title": "<@&1565343194479337472>",
-      "text": "🔧 **MAJ MODS APPLIQUÉES — SERVEUR ON** ✅\nDeux mods updatés côté serveur :\n🐺 **SMCS Mutants** → fix perf majeur (plus de freeze/stutter en combat mutant)\n🚙 **RUSForma Vehicles** → fix slots d'inventaire + VBL flottant remis\n👉 **Relancez votre launcher DZSA** pour télécharger les MAJ, puis reconnectez-vous.\nBon jeu les survivants 🎮",
-      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1574832607206711489"
     }
   ]
 }
