@@ -1,7 +1,14 @@
 {
   "_comment": "Auto-généré par dkz-announcements depuis le Discord DARKZONE. Ne pas éditer à la main.",
-  "_updated": "2026-11-29T16:10:50.930Z",
+  "_updated": "2026-11-29T16:36:33.809Z",
   "items": [
+    {
+      "date": "29 Nov · 17h36",
+      "channel": "annonces",
+      "title": "✅— Serveur de retour !",
+      "text": "Désolé pour la galère, un petit souci technique mais tout est stable maintenant 🙏\n🎁 Pour celles et ceux qui attendaient des récompenses vote :\nReconnectez-vous et vos items seront livrés dans votre inventaire\n(ou à vos pieds si plein).\nBon jeu ! <@&1565343194479337472>",
+      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1576637993999933671"
+    },
     {
       "date": "29 Nov · 17h10",
       "channel": "annonces",
@@ -65,13 +72,6 @@
       "title": "☣️ DARKZONE GENESYS RP",
       "text": "## LAUNCHER OFFICIEL | VERSION 1.8.3\n**UNE NOUVELLE PORTE D'ENTRÉE VERS ANTORIA.**\n@everyone\nSurvivants, DARKZONE franchit une nouvelle étape dans son développement.\nNotre launcher officiel passe aujourd'hui en version stable. Développé sur mesure pour notre communauté, il centralise désormais tout ce dont vous avez besoin pour rejoindre l'aventure GENESYS.\nTerminé les manipulations interminables, les vérifications manuelles et les galères du Workshop.\n**Un launcher. Un clic. Une destination : ANTORIA.** https://github.com/EVconsult/darkzone-launcher-releases/releases/latest/download/DARKZONE-Launcher-Setup.exe\n━━━━━━━━━━━━━━━━━━━━━━\n🎮 **CONNEXION DIRECTE**\nLancement automatique de Steam, initialisation de BattlEye et connexion au serveur DARKZONE. Plus besoin de passer par le launcher traditionnel de DayZ.\n🔄 **MISES À JOUR AUTOMATIQUES**\nLe launcher évolue avec DARKZONE. Chaque nouvelle version s'installe automatiquement au démarrage, sans intervention de votre part.\n📡 **ANTORIA SOUS SURVEILLANCE**\nAccédez en temps réel aux informations du serveur :\n- Nombre de survivants connectés\n- Ping et disponibilité du serveur\n- Cycle jour/nuit\n- Temps de fonctionnement et prochain redémarrage\n- Pic de fréquentation sur 24 heures\n- Statut de votre whitelist\n📰 **RESTEZ CONNECTÉS À DARKZONE**\nLes annonces officielles de notre Discord sont directement intégrées au launcher. Actualités, événements et évolutions du serveur restent accessibles, même lorsque Discord est fermé.\n🎞️ **GENESYS : 100 ANS APRÈS L'APOCALYPSE**\nDès votre premier lancement, plongez dans le prologue de notre univers. Découvrez les origines d'un monde dont vous ne connaissez encore qu'une infime partie.\nLes anciens pourront retrouver cette vidéo à tout moment depuis l'onglet LORE.\n🧩 **GESTION INTELLIGENTE DES MODS**\nLe launcher vérifie automatiquement les mods nécessaires à votre connexion et vous signale ceux qui sont manquants avant votre départ pour Antoria.\n━━━━━━━━━━━━━━━━━━━━━━\nDARKZONE ne se résume pas à un serveur DayZ.\nC'est un univers, une histoire en perpétuelle évolution, une communauté et désormais un environnement entièrement dédié à votre expérience de jeu.\nNous continuons à développer nos propres outils pour vous permettre de vous concentrer sur l'essentiel : **votre aventure, votre immersion, votre Roleplay.**\n**LAUNCHER GENESYS v1.8.3**\n🟢 VERSION STABLE DISPONIBLE\n**INITIALISATION TERMINÉE.**\n**DESTINATION : ANTORIA.**\n**À VOUS DE JOUER.**\n🐦‍⬛ **DARKZONE GENESYS RP**\n*La fin du monde n'était que le commencement de votre histoire.*",
       "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1575989441468571698"
-    },
-    {
-      "date": "27 Nov · 19h08",
-      "channel": "annonces",
-      "title": "🔧 **MAINTENANCE TERMINÉE — Retour en jeu**",
-      "text": "Désolés pour la coupure. Deux soucis combinés : le mod **Community Online Tools** a reçu une refonte majeure (14 oct) incompatible avec son extension **Terje-Compatibility-COT** (retirée du Workshop par son auteur), et la version corrective de COT (`2026.11.271636`) n'est sortie qu'aujourd'hui à 16h42.\n**Actions prises :**\n• COT mis à jour côté serveur\n• `@Terje-Compatibility-COT` désactivé jusqu'au retour d'une version compatible (veille auto active)\n**Impact pour vous :** aucun côté gameplay. Les mods Terje de base (Medical, Core, Skills) restent 100% actifs. Seule l'intégration croisée des menus COT sur objets Terje est inactive.\nMerci pour votre patience. Retour en jeu, survivants.\n_— Staff DARKZONE GENESYS_ <@&1565343194479337472>",
-      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1575936305089482773"
     }
   ]
 }
