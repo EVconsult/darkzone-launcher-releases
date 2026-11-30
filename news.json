@@ -1,7 +1,15 @@
 {
   "_comment": "Auto-généré par dkz-announcements depuis le Discord DARKZONE. Ne pas éditer à la main.",
-  "_updated": "2026-11-30T14:31:53.300Z",
+  "_updated": "2026-11-30T14:41:22.731Z",
   "items": [
+    {
+      "date": "30 Nov · 15h41",
+      "channel": "annonces",
+      "title": "🔧 **MAJ DAYZ 1.30 UPDATE 4 — BOHEMIA A POUSSÉ CE JOUR**",
+      "text": "@everyone\nBohemia Interactive vient de déployer la mise à jour **1.30 Update 4 (build 1.30.164423)**. Le serveur DARKZONE est déjà à jour. Vos personnages, bases et objets sont **préservés** — aucun wipe.\n━━━━━━━━━━━━━━━━━━━━━━\n⚠️ **AVANT DE VOUS RECONNECTER**\nLancez Steam → votre client DayZ doit se mettre à jour automatiquement. Si ce n'est pas le cas, clic droit sur DayZ dans votre bibliothèque → **Propriétés → Mises à jour** → forcer la MAJ. **Un client non à jour sera refusé par le serveur.**\n━━━━━━━━━━━━━━━━━━━━━━\n🐛 **CE QUI CHANGE POUR VOUS**\n🔒 **Serrures à code** — Plusieurs exploits corrigés. Les codes ne se décalent plus après un restart serveur. Vos bases sont plus sûres.\n🏹 **Fin des bolts infinis** — L'exploit couteau + truelle (et baïonnette + objet tranchant) qui permettait de dupliquer les carreaux d'arbalète est **corrigé**. Fini la triche.\n💧 **Eau et lavage** — Interactions à l'eau améliorées. Purification des gourdes fixée. Impossible de se laver à l'eau bouillante. Le widget \"Laver le visage\" est mieux placé.\n🏗️ **Construction** — Démonter un objet ne démonte plus les objets connectés (gros bug de base building réglé).\n🏍️ **Motos** — Plus de dégâts si partiellement immergées, éjection correcte en cas de submersion, collisions basse vitesse plus clémentes.\n🐕 **Chiens** — Nouveaux comportements, animations et sons dédiés. Ils sont plus vivants… et plus dangereux.\n🏚️ **Bunker Frostline** — Nécessite désormais son générateur allumé pour s'ouvrir.\n🎯 **Divers** — Fin de l'exploit de duplication de culasse. Les décorations de Noël ruinées ne s'allument plus. Animations rechargement bolt-action améliorées. Particules de poussière ajoutées lors de tirs près de surfaces poussiéreuses.\n━━━━━━━━━━━━━━━━━━━━━━\n⚠️ **BUGS CONNUS SIGNALÉS PAR BOHEMIA**\n› Explosions peuvent endommager des composants reconstruibles éloignés\n› Les objets peuvent parfois être lancés à travers les bâtiments\n› Flèche d'arbalète mal positionnée au chargement\n━━━━━━━━━━━━━━━━━━━━━━\nBon retour en zone, survivants. Si vous rencontrez un bug après MAJ, ouvrez un ticket #tickets-staff.\n— L'équipe DARKZONE GENESYS\n<@&1565343194479337472>",
+      "image": "https://cdn.discordapp.com/attachments/1491114626560294963/1576971393948459070/a2b6522a-f5c8-4712-a3ba-e1a4513e0d12.png?ex=6b0edc8f&is=6b0d8b0f&hm=22eb2b7c7535b156f08e3288bd268e12b24448bc03196ca3178c3e6853521323&",
+      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1576971394065891401"
+    },
     {
       "date": "30 Nov · 15h31",
       "channel": "annonces",
@@ -68,13 +76,6 @@
       "title": "🔧 FIX RÉCOMPENSES DE VOTE — PALIER 7 (et 13)",
       "text": "Survivants,\nCertains d'entre vous ont voté pour le serveur, atteint le palier 7 (75 votes — Morphine + Saline IV), cliqué sur \"Réclamer\"… et n'ont rien reçu en jeu. C'est confirmé : il y avait un bug.\n🔍 Ce qui s'est passé :\nLes récompenses médicales du palier 7 (et du palier 13 JACKPOT) utilisaient les items DayZ vanilla (Morphine, SalineBag). Problème : sur notre map Antoria, avec Terje-Medicine et l'univers S.T.A.L.K.E.R., ces items ne sont pas spawnables. Le bot envoyait bien l'ordre de livraison, mais le jeu générait du vide → vos slots restaient vides sans erreur visible.\n✅ Ce qui est corrigé (grille v3) :\n› Morphine → Stalker_Morphine (univers S.T.A.L.K.E.R., cohérent lore DKZ)\n› SalineBag → SalineBagIV (version prête à perfusion)\n🎁 5 joueurs identifiés et déjà re-crédités automatiquement :\n<@439403295727943682>  · <@213415082690871296>  <@1297937059708932200> · <@259709787371995136>  · <@687658687896092692>\n→ Reconnectez-vous au serveur, vos items apparaîtront directement dans votre inventaire au spawn (ou au sol si inventaire plein).\n⚠️ Vous pensez être concerné aussi ?\nSi vous avez atteint le palier 7 (75 votes) ou le palier 13 (JACKPOT — 270 votes) sans rien recevoir in-game depuis le lancement du système, ouvrez un ticket — on vérifie dans la DB et on vous ré-injecte.\n🙏 Merci à tous pour votre patience et vos votes — c'est grâce à ça qu'on remonte dans le classement top-serveurs et qu'on continue de faire vivre Antoria. Les autres paliers (1-6, 8-12) fonctionnent nickel, donc continuez de voter sans crainte 🩸\n— L'équipe DARKZONE GENESYS <@&1565343194479337472>",
       "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1576280052100898999"
-    },
-    {
-      "date": "28 Nov · 10h38",
-      "channel": "annonces",
-      "title": "🔥 MAJ LAUNCHER DARKZONE v1.8.6",
-      "text": "Refonte visuelle complète du launcher — on a harmonisé toute la palette pour un rendu plus pro et plus lisible.\n✨ Ce qui change :\n• Nouvelle palette : rouge DKZ pour l'action, cyan électrique pour le statut/online, doré chaud pour le lore\n• Halo du logo en cyan holographique\n• Fin de l'orange criard dans la page LORE — ambiance plus sobre/mature\n• Statut serveur, mods, Radio Zénit, waveform : tout en cyan\n• Nouveau texte d'accroche sur l'accueil (thème GENESYS)\n• 2 nouvelles vidéos dispos dans l'onglet LORE : Chapitre 1 — Les origines + ANTORIA 2100\n• Bouton \"Rejoindre le vocal\" dans l'onglet Communauté → ouvre direct Discord sur le salon 🔊 En jeu\n📥 Comment MAJ ?\nRelance le launcher — il se met à jour tout seul. Sinon télécharge la v1.8.6 sur le site DKZ.\n⚠️ Note dev : la connexion auto-vocale (sans cliquer dans Discord) arrive dans une prochaine MAJ — nécessite une intégration RPC Discord qu'on a préparée mais pas encore livrée. <@&1565343194479337472>",
-      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1576170522113216694"
     }
   ]
 }
