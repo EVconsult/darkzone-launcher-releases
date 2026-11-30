@@ -1,7 +1,15 @@
 {
   "_comment": "Auto-généré par dkz-announcements depuis le Discord DARKZONE. Ne pas éditer à la main.",
-  "_updated": "2026-11-30T11:04:03.877Z",
+  "_updated": "2026-11-30T13:28:28.657Z",
   "items": [
+    {
+      "date": "30 Nov · 14h28",
+      "channel": "annonces",
+      "title": "https://youtu.be/g3Rxh4-HwfA teaser Chapitre II Le FACT…",
+      "text": "https://youtu.be/g3Rxh4-HwfA teaser Chapitre II Le FACTEUR HUMAIN @everyone",
+      "image": "https://i.ytimg.com/vi/g3Rxh4-HwfA/maxresdefault.jpg",
+      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1576953045013766276"
+    },
     {
       "date": "30 Nov · 12h03",
       "channel": "annonces",
@@ -66,13 +74,6 @@
       "title": "🔄 **MAJ LAUNCHER DARKZONE v1.8.4**",
       "text": "Survivants, nouvelle version du launcher déployée.\n**▸ Ce qui change :**\nLe mod **@Terje-Compatibility-COT** est de retour dans la liste des mods requis (voir annonce précédente — nouveau Workshop ID). Le launcher va détecter si le mod manque dans vos abonnements Steam et vous guidera pour l'abonner en 1 clic depuis la page **Mods & Workshop**.\n**▸ Comment MAJ :**\nRien à faire. Ouvrez simplement votre launcher DARKZONE — l'auto-update détecte la v1.8.4, télécharge en arrière-plan, et vous propose un redémarrage. **~15 secondes max.**\n**▸ Si vous n'avez pas encore le launcher :**\nTéléchargez-le ici (lien officiel, toujours la dernière version) :\n`https://github.com/EVconsult/darkzone-launcher-releases/releases/latest/download/DARKZONE-Launcher-Setup.exe`\n**▸ Problème de connexion après MAJ ?**\nVérifiez dans la page **Mods** du launcher que tous les mods sont à ✓. S'il reste du rouge, cliquez sur le mod pour l'abonner. Si ça persiste, ouvrez un ticket #tickets-staff.\nBonne partie.\n_— Staff DARKZONE GENESYS_ <@&1565343194479337472>",
       "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1576157556349476925"
-    },
-    {
-      "date": "28 Nov · 09h43",
-      "channel": "annonces",
-      "title": "🔧 **MAJ MOD — @Terje-Compatibility-COT de retour**",
-      "text": "Survivants,\nL'extension **Terje Compatibility COT** est de nouveau disponible sur le Steam Workshop (nouvelle version compatible avec la refonte majeure de COT). Elle a été remise côté serveur, l'intégration croisée entre les mods **Terje** (Medical, Core, Skills, Start Screen) et **Community Online Tools** est à nouveau active.\n**▸ Pour vous, rien à faire si :**\nVous utilisez le **Launcher DARKZONE v1.8.4** — il détectera automatiquement le mod manquant et vous proposera de l'abonner en 1 clic.\n**▸ Si vous passez par DZSA Launcher ou Steam direct :**\nAbonnez-vous manuellement au nouveau mod ici :\n`https://steamcommunity.com/sharedfiles/filedetails/?id=3649959707`\n⚠️ **Attention :** c'est un **nouveau Workshop ID** (3649959707). L'ancien (3359677479) a été retiré du Workshop par son auteur. Si vous aviez encore l'ancienne version dans vos abonnements, désabonnez-la pour éviter tout conflit.\n**▸ Lancement du jeu :**\nDémarrez le launcher DARKZONE (ou DZSA), laissez-le vérifier les mods, cliquez JOUER. Le serveur accepte les connexions normalement.\nBonne partie, <@&1565343194479337472> .\n_— Staff DARKZONE GENESYS_",
-      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1576156578241970348"
     }
   ]
 }
