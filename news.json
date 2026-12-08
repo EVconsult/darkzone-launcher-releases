@@ -1,7 +1,14 @@
 {
   "_comment": "Auto-généré par dkz-announcements depuis le Discord DARKZONE. Ne pas éditer à la main.",
-  "_updated": "2026-12-08T13:23:09.969Z",
+  "_updated": "2026-12-08T13:33:36.867Z",
   "items": [
+    {
+      "date": "08 Déc · 14h33",
+      "channel": "annonces",
+      "title": "Maintenance terminé SERVEUR ON 🟢  <@&1565343194479337472>",
+      "text": "Maintenance terminé SERVEUR ON 🟢  <@&1565343194479337472>",
+      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1579853444276162674"
+    },
     {
       "date": "08 Déc · 14h07",
       "channel": "annonces",
@@ -67,14 +74,6 @@
       "title": "🩸❄️ **DÉCEMBRE S'OUVRE SUR DARKZONE — 3 GRANDES NOUVEAUTÉS** ❄️🩸",
       "text": "@everyone\nLe serveur entre dans une nouvelle phase cette nuit. Trois chantiers viennent d'être déployés en parallèle pour cette entrée en Décembre.\n━━━━━━━━━━━━━━━━━━━━━━\n🪑 **1. UN PEU DE CHALEUR DANS LES RUINES**\nL'univers post-apo d'Antoria s'enrichit d'un vaste pack de **meubles survivalistes** à trouver un peu partout en loot :\n› Lits, canapés, tables, armoires, bibliothèques, horloges, foyers de fortune, tentes et racks d'armes\n› Crédences, étagères, bar, BBQ à bidon, poêle à bois, serre, plantes, peluches, tapis, rideaux, tableaux\n› Déployables à partir de kits, démontables au tournevis, verrouillables au cadenas à code\n⚠️ **Certains objets restent interdits en loot naturel** : les workbench de métier (atelier, chimie, scie, maçonnerie, couture, pont élévateur, presse rechargement), l'éolienne et les coffres-forts personnels/vault.\nIls seront distribués uniquement par le staff lors d'événements RP ou en récompense de quêtes avancées.\n*Il est maintenant temps de reconstruire un foyer, même au milieu de rien.*\n━━━━━━━━━━━━━━━━━━━━━━\n🧟 **2. MAJ COMPORTEMENT INFECTÉS**\nMise à jour du mod **Inedia Infected AI** côté serveur :\n› Réglages affinés sur la **détection visuelle** (aggro moins abusive sur longue distance en journée)\n› Correction de la **persistance de poursuite** après irritation\n› Les zombies cherchent, écoutent et traversent comme avant — mais **plus équilibrés** pour un gameplay RP tendu sans être frustrant\n━━━━━━━━━━━━━━━━━━━━━━\n🩸 **3. TOP VOTES DÉCEMBRE 2026 — LA GRILLE V3.5 EST ACTIVE**\nLe classement est **remis à zéro**. La nouvelle grille XXL de Décembre est en place :\n🥉 **4 paliers Bronze** (P1 à P4 · 1 à 20 votes)\n🥈 **5 paliers Argent** (P5 à P9 · 35 à 130 votes)\n🥇 **4 paliers Or** (P10 à P13 · 160 à 270 votes)\n💎 **2 paliers Légendaire** (P14 à P15 · 300 et 330 votes)\n🩸 **1 JACKPOT ULTIME** (P16 · **360 votes** — *\"Le Warlord de l'Hiver\"*)\nPlafond physique sur top-serveurs = 372 votes/mois. **Le Jackpot est à 360. Sera-t-il atteint pour la première fois en décembre ?**\n🎯 Allez voter : `#🎁-récompenses-vote` → bouton 🗳️ **Voter**\n━━━━━━━━━━━━━━━━━━━━━━\nBon décembre, survivants.\n— L'équipe DARKZONE GENESYS\n<@&1565343194479337472>",
       "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1577102590800568341"
-    },
-    {
-      "date": "30 Nov · 15h41",
-      "channel": "annonces",
-      "title": "🔧 **MAJ DAYZ 1.30 UPDATE 4 — BOHEMIA A POUSSÉ CE JOUR**",
-      "text": "@everyone\nBohemia Interactive vient de déployer la mise à jour **1.30 Update 4 (build 1.30.164423)**. Le serveur DARKZONE est déjà à jour. Vos personnages, bases et objets sont **préservés** — aucun wipe.\n━━━━━━━━━━━━━━━━━━━━━━\n⚠️ **AVANT DE VOUS RECONNECTER**\nLancez Steam → votre client DayZ doit se mettre à jour automatiquement. Si ce n'est pas le cas, clic droit sur DayZ dans votre bibliothèque → **Propriétés → Mises à jour** → forcer la MAJ. **Un client non à jour sera refusé par le serveur.**\n━━━━━━━━━━━━━━━━━━━━━━\n🐛 **CE QUI CHANGE POUR VOUS**\n🔒 **Serrures à code** — Plusieurs exploits corrigés. Les codes ne se décalent plus après un restart serveur. Vos bases sont plus sûres.\n🏹 **Fin des bolts infinis** — L'exploit couteau + truelle (et baïonnette + objet tranchant) qui permettait de dupliquer les carreaux d'arbalète est **corrigé**. Fini la triche.\n💧 **Eau et lavage** — Interactions à l'eau améliorées. Purification des gourdes fixée. Impossible de se laver à l'eau bouillante. Le widget \"Laver le visage\" est mieux placé.\n🏗️ **Construction** — Démonter un objet ne démonte plus les objets connectés (gros bug de base building réglé).\n🏍️ **Motos** — Plus de dégâts si partiellement immergées, éjection correcte en cas de submersion, collisions basse vitesse plus clémentes.\n🐕 **Chiens** — Nouveaux comportements, animations et sons dédiés. Ils sont plus vivants… et plus dangereux.\n🏚️ **Bunker Frostline** — Nécessite désormais son générateur allumé pour s'ouvrir.\n🎯 **Divers** — Fin de l'exploit de duplication de culasse. Les décorations de Noël ruinées ne s'allument plus. Animations rechargement bolt-action améliorées. Particules de poussière ajoutées lors de tirs près de surfaces poussiéreuses.\n━━━━━━━━━━━━━━━━━━━━━━\n⚠️ **BUGS CONNUS SIGNALÉS PAR BOHEMIA**\n› Explosions peuvent endommager des composants reconstruibles éloignés\n› Les objets peuvent parfois être lancés à travers les bâtiments\n› Flèche d'arbalète mal positionnée au chargement\n━━━━━━━━━━━━━━━━━━━━━━\nBon retour en zone, survivants. Si vous rencontrez un bug après MAJ, ouvrez un ticket #tickets-staff.\n— L'équipe DARKZONE GENESYS\n<@&1565343194479337472>",
-      "image": "https://cdn.discordapp.com/attachments/1491114626560294963/1576971393948459070/a2b6522a-f5c8-4712-a3ba-e1a4513e0d12.png?ex=6b18bfcf&is=6b176e4f&hm=ed27c0adb58dead6805874db8aa3bd35e85ef654abaf9f45f388bb00c292400d&",
-      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1576971394065891401"
     }
   ]
 }
