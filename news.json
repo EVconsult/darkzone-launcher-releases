@@ -1,7 +1,14 @@
 {
   "_comment": "Auto-généré par dkz-announcements depuis le Discord DARKZONE. Ne pas éditer à la main.",
-  "_updated": "2026-12-09T12:17:43.977Z",
+  "_updated": "2026-12-09T12:31:00.938Z",
   "items": [
+    {
+      "date": "09 Déc · 13h30",
+      "channel": "annonces",
+      "title": "@everyone",
+      "text": "🔄 **MAJ DayZ 1.30 Patch 4 appliquée**\nLe serveur tourne maintenant sur la toute dernière build Bohemia Interactive (sortie le 01/12).\n**📋 Ce qui change pour vous :**\n🐛 Correctifs engine importants — fini les exploits de duplication de bolts, les bypass de générateur et les PIN de code locks compromis\n🔫 Effets de poussière quand vous tirez près de surfaces sèches\n🔨 Effets de particules quand vous détruisez les structures reconstructibles\n🐺 Nouvelles animations/sons pour les chiens (Badlands)\n⚙️ Base building — widgets affichent les matériaux nécessaires\n🔒 Combination lock amélioré (animation + visuel)\n**🎮 Côté joueurs :**\nSi vous n'arrivez pas à vous connecter → **fermez le Launcher**, laissez **Steam updater DayZ** (petite MAJ auto), puis relancez.\nLes joueurs qui tournent déjà à jour ne verront aucune différence.\n🟢 **SERVEUR ON** — bon jeu à tous !\nDARKZONE GENESYS @everyone",
+      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1580200078772277320"
+    },
     {
       "date": "09 Déc · 13h17",
       "channel": "annonces",
@@ -65,14 +72,6 @@
       "title": "<@&1565343194479337472> Maintenance en cour: Maj fichie…",
       "text": "<@&1565343194479337472> Maintenance en cour: Maj fichiers , equilbarqge loots, modification Spawns vagabond rajout items arrte max pour 15 mn",
       "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1578811072234913923"
-    },
-    {
-      "date": "03 Déc · 23h33",
-      "channel": "annonces",
-      "title": "🌐 **DARKZONE GENESYS RP : UN NOUVEAU SITE POUR UNE NOUVELLE ÈRE !**",
-      "text": "À quelques jours de l'ouverture du **CHAPITRE II : LE FACTEUR HUMAIN**, DARKZONE poursuit sa transformation.\nNotre site officiel vient de faire l'objet d'une refonte complète. Bien plus qu'un simple changement esthétique, nous avons repensé l'intégralité de votre expérience de navigation.\n**AU PROGRAMME :**\n🔴 Une nouvelle identité graphique, plus immersive et plus moderne.\n🔴 Une page d'accueil entièrement repensée.\n🔴 Une interface dédiée à notre Launcher exclusif.\n🔴 Un Lore présenté sous forme d'archives confidentielles.\n🔴 Une présentation approfondie de notre expérience Roleplay.\n🔴 Un règlement interactif avec moteur de recherche intégré.\n🔴 Une page retraçant l'histoire et les ambitions du projet.\n🔴 Une galerie consacrée à notre univers.\nChaque page possède désormais sa propre identité visuelle, tout en conservant l'ADN de DARKZONE GENESYS.\nLe site constitue également la première porte d'entrée de nos futurs survivants. Il était donc essentiel qu'il soit à la hauteur de l'univers que nous avons construit.\n🌐 **DÉCOUVREZ LE NOUVEAU SITE OFFICIEL :**\nhttps://www.darkzonegenesysroleplay.com\nN'hésitez pas à nous faire part de vos retours et à partager le site autour de vous !\n**DARKZONE GENESYS RP**\n**CHAPITRE II : LE FACTEUR HUMAIN**\n📅 **10 DÉCEMBRE 2026**\n**101 QUÊTES. UN MONDE À RECONSTRUIRE. UNE HISTOIRE À ÉCRIRE.**\n*Ils avaient tout prévu. Sauf vous.* @everyone",
-      "image": "https://cdn.discordapp.com/attachments/1491114626560294963/1578177365828305006/9054335e-03f7-471c-bc92-3cd52b71a786_1.png?ex=6b1a7ff5&is=6b192e75&hm=4ecdccbd0c71dc95b067181d71a9e6b2f8e4d9cbebd8782cd23995712ab4aaec&",
-      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1578177366184689694"
     }
   ]
 }
