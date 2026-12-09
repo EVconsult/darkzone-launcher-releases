@@ -1,7 +1,14 @@
 {
   "_comment": "Auto-généré par dkz-announcements depuis le Discord DARKZONE. Ne pas éditer à la main.",
-  "_updated": "2026-12-09T20:48:21.763Z",
+  "_updated": "2026-12-09T20:51:02.094Z",
   "items": [
+    {
+      "date": "09 Déc · 21h50",
+      "channel": "annonces",
+      "title": "@everyone",
+      "text": "🟢 **Serveur UP** après MAJ du mod RZ_Core Framework\n👉 **Pensez à relancer votre launcher** pour pull la dernière version du mod.\nBon jeu ! 🎮",
+      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1580325912753479763"
+    },
     {
       "date": "09 Déc · 21h48",
       "channel": "annonces",
@@ -65,13 +72,6 @@
       "title": "Maintenance terminé SERVEUR ON 🟢  <@&1565343194479337472>",
       "text": "Maintenance terminé SERVEUR ON 🟢  <@&1565343194479337472>",
       "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1579853444276162674"
-    },
-    {
-      "date": "08 Déc · 14h07",
-      "channel": "annonces",
-      "title": "Maintenance rapide serveur durée 110 mn <@&156534319447…",
-      "text": "Maintenance rapide serveur durée 110 mn <@&1565343194479337472>",
-      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1579846868060606555"
     }
   ]
 }
