@@ -1,7 +1,14 @@
 {
   "_comment": "Auto-généré par dkz-announcements depuis le Discord DARKZONE. Ne pas éditer à la main.",
-  "_updated": "2026-12-09T17:03:12.443Z",
+  "_updated": "2026-12-09T19:50:33.321Z",
   "items": [
+    {
+      "date": "09 Déc · 20h50",
+      "channel": "annonces",
+      "title": "🌠 **Mini restart — MAJ mod**",
+      "text": "Petite mise à jour en cours du mod des événements d'impact d'astéroïde (RZ_AsteroidEvent), publiée aujourd'hui sur le Workshop.\n📋 Impact gameplay quotidien : **aucun** (le mod est GM-only sur DARKZONE — les events sont déclenchés manuellement par les GM pour des moments RP).\nOn ne connaît pas le détail précis du changelog de cette release, mais on reste à jour pour avoir les derniers fix côté engine.\n⏱️ **~3 min de downtime** → on revient tout de suite !\n🟢 Bon jeu !\n<@&1565343194479337472>",
+      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1580310692429435112"
+    },
     {
       "date": "09 Déc · 13h30",
       "channel": "annonces",
@@ -65,13 +72,6 @@
       "title": "✅ Serveur ON !",
       "text": "🆕 PATCH LOOT DÉPLOYÉ :\n👕 ~500 nouveaux vêtements SFP + RusForma qui popent (masques tactiques, bérets russes, tenues VDV/SA/Bratok/Podlesok, pompiers MCHS, combis Stalker...)\n👟 Chaussures ×5 plus visibles (jogging, military, hiking, Asmond, SFP tactical)\n🔫 Boost munitions ×2 (9mm, .308, .380, .45, .357, 12ga, 7.62, .300 Win)\nSpawn vagabon modifié StBern OUT\n👉 Loot respawn en cours, les premières fouilles donneront des résultats dans 15-30 min.\nBonnes expéditions ! <@&1565343194479337472>",
       "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1578813555950747851"
-    },
-    {
-      "date": "05 Déc · 17h31",
-      "channel": "annonces",
-      "title": "<@&1565343194479337472> Maintenance en cour: Maj fichie…",
-      "text": "<@&1565343194479337472> Maintenance en cour: Maj fichiers , equilbarqge loots, modification Spawns vagabond rajout items arrte max pour 15 mn",
-      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1578811072234913923"
     }
   ]
 }
