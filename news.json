@@ -1,7 +1,14 @@
 {
   "_comment": "Auto-généré par dkz-announcements depuis le Discord DARKZONE. Ne pas éditer à la main.",
-  "_updated": "2026-12-12T19:03:04.775Z",
+  "_updated": "2026-12-12T19:41:28.810Z",
   "items": [
+    {
+      "date": "12 Déc · 20h41",
+      "channel": "annonces",
+      "title": "Salut les <@&1565343194479337472> !",
+      "text": "Nous vous attendons nombreux ce soir pour une grande session de RP !\nPour celles et ceux qui n’ont pas remis les pieds sur le serveur depuis quelques jours, voire quelques semaines, c’est l’occasion idéale de découvrir tout le travail accompli ainsi que les nombreuses nouveautés installées sur le serveur ces derniers jours!\nDe belles évolutions qui viendront enrichir et diversifier votre expérience de jeu sur DarkZone Genesys !\nAlors, venez nombreux et nombreuses ! C’est le moment de nous retrouver, de faire vivre le serveur et de nous rassembler autour du RP !\nOn compte sur vous !",
+      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1581395572235960430"
+    },
     {
       "date": "12 Déc · 10h27",
       "channel": "annonces",
@@ -68,13 +75,6 @@
       "title": "🌠 **Mini restart — MAJ mod**",
       "text": "Petite mise à jour en cours du mod des événements d'impact d'astéroïde (RZ_AsteroidEvent), publiée aujourd'hui sur le Workshop.\n📋 Impact gameplay quotidien : **aucun** (le mod est GM-only sur DARKZONE — les events sont déclenchés manuellement par les GM pour des moments RP).\nOn ne connaît pas le détail précis du changelog de cette release, mais on reste à jour pour avoir les derniers fix côté engine.\n⏱️ **~3 min de downtime** → on revient tout de suite !\n🟢 Bon jeu !\n<@&1565343194479337472>",
       "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1580310692429435112"
-    },
-    {
-      "date": "09 Déc · 13h30",
-      "channel": "annonces",
-      "title": "🔄 **MAJ DayZ 1.30 Patch 4 appliquée**",
-      "text": "Le serveur tourne maintenant sur la toute dernière build Bohemia Interactive (sortie le 01/12).\n**📋 Ce qui change pour vous :**\n🐛 Correctifs engine importants — fini les exploits de duplication de bolts, les bypass de générateur et les PIN de code locks compromis\n🔫 Effets de poussière quand vous tirez près de surfaces sèches\n🔨 Effets de particules quand vous détruisez les structures reconstructibles\n🐺 Nouvelles animations/sons pour les chiens (Badlands)\n⚙️ Base building — widgets affichent les matériaux nécessaires\n🔒 Combination lock amélioré (animation + visuel)\n**🎮 Côté joueurs :**\nSi vous n'arrivez pas à vous connecter → **fermez le Launcher**, laissez **Steam updater DayZ** (petite MAJ auto), puis relancez.\nLes joueurs qui tournent déjà à jour ne verront aucune différence.\n🟢 **SERVEUR ON** — bon jeu à tous !\nDARKZONE GENESYS @everyone",
-      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1580200078772277320"
     }
   ]
 }
