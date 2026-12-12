@@ -1,7 +1,15 @@
 {
   "_comment": "Auto-généré par dkz-announcements depuis le Discord DARKZONE. Ne pas éditer à la main.",
-  "_updated": "2026-12-12T09:19:26.971Z",
+  "_updated": "2026-12-12T09:27:14.307Z",
   "items": [
+    {
+      "date": "12 Déc · 10h27",
+      "channel": "annonces",
+      "title": "@everyone",
+      "text": "# ☠️ LES PRÉDATEURS DE LA ZONE\nCertains habitants de la Zone ne cherchent ni votre compagnie ni votre aide. Ils convoitent votre équipement, votre vie… ou votre tête.\n⚠️ **RÈGLE D'OR : MASQUE = IA HOSTILE.**\nPréparez-vous à combattre, à négocier ou à fuir.\n━━━━━━━━━━━━━━━━━\n⚫ **LES CRIMSON**\nAnciens membres du NAC, lourdement équipés et coordonnés. Ils tirent à vue, sans sommation. Aucune négociation possible.\n🔴 **LES BANDITS (Highwaymen)**\nSpécialistes du racket sur les routes. Coopérer et abandonner votre équipement pourrait vous sauver la vie.\n🔴 **LES EMBUSCADES (HeatAmbushes)**\nDes prédateurs opportunistes qui frappent sans avertissement lorsque vous êtes vulnérable.\n🔴 **LES VAUTOURS (Vultures)**\nAttirés par les combats, ils dépouillent les morts et s'attaquent aux survivants affaiblis.\n🐺 **LES BLOODHOUNDS**\nDes escouades accompagnées de chiens de traque K9, lancées à la poursuite des survivants ayant commis des crimes graves. Vous êtes désormais leur proie.\n🎯 **LES NEMESIS**\nUn ennemi personnel, patient et déterminé. Il vous traque, vous observe et attend son heure. Sa mission ne prendra fin qu'à votre mort ou à la sienne.\n━━━━━━━━━━━━━━━━━\n⚖️ **LE SYSTÈME DE KARMA**\nMeurtres de civils, agressions, vols, trahisons… vos actes alimentent votre niveau de menace.\nLes conséquences peuvent être terribles :\n• Déclenchement d'une traque des Bloodhounds.\n• Apparition d'un Nemesis.\n• Hostilité accrue des factions.\nVous êtes libres de vos choix, mais pas de leurs conséquences.\n━━━━━━━━━━━━━━━━━\n🧭 **SURVIVRE DANS LA ZONE**\nObservez, restez vigilants, privilégiez les déplacements en groupe et ne sous-estimez jamais vos adversaires.\n**Désormais, vous n'êtes plus seulement les chasseurs. Vous pouvez aussi devenir les proies.**\nBonne chasse… ou bonne fuite.\n☢️ **DARKZONE GENESYS | CHAPITRE II**\n**LE FACTEUR HUMAIN**",
+      "image": "https://cdn.discordapp.com/attachments/1491114626560294963/1581240991090868315/6600429c-6f95-4471-885f-dd825474ee0c.png?ex=6b1e64ee&is=6b1d136e&hm=1bad238c26a4667b3d1115fcf63108dfadff24cfe12afff5ec9a7eb0eca918cb&",
+      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1581240991653044245"
+    },
     {
       "date": "12 Déc · 10h19",
       "channel": "annonces",
@@ -67,13 +75,6 @@
       "title": "🔄 **MAJ DayZ 1.30 Patch 4 appliquée**",
       "text": "Le serveur tourne maintenant sur la toute dernière build Bohemia Interactive (sortie le 01/12).\n**📋 Ce qui change pour vous :**\n🐛 Correctifs engine importants — fini les exploits de duplication de bolts, les bypass de générateur et les PIN de code locks compromis\n🔫 Effets de poussière quand vous tirez près de surfaces sèches\n🔨 Effets de particules quand vous détruisez les structures reconstructibles\n🐺 Nouvelles animations/sons pour les chiens (Badlands)\n⚙️ Base building — widgets affichent les matériaux nécessaires\n🔒 Combination lock amélioré (animation + visuel)\n**🎮 Côté joueurs :**\nSi vous n'arrivez pas à vous connecter → **fermez le Launcher**, laissez **Steam updater DayZ** (petite MAJ auto), puis relancez.\nLes joueurs qui tournent déjà à jour ne verront aucune différence.\n🟢 **SERVEUR ON** — bon jeu à tous !\nDARKZONE GENESYS @everyone",
       "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1580200078772277320"
-    },
-    {
-      "date": "09 Déc · 13h17",
-      "channel": "annonces",
-      "title": "@everyone",
-      "text": "# 🔧 MISE À JOUR DAYZ\nUne mise à jour de DayZ nécessite une intervention technique sur le serveur DARKZONE.\nLe serveur sera temporairement indisponible le temps d'effectuer la mise à jour et les vérifications nécessaires.\n⚠️ **AVANT DE VOUS RECONNECTER**\nPensez à vérifier que votre client DayZ est bien à jour sur Steam.\nNous vous informerons dès la remise en ligne du serveur.\nÀ la veille du lancement du **CHAPITRE II : LE FACTEUR HUMAIN**, nous restons particulièrement vigilants quant à la stabilité du serveur.\nMerci pour votre patience.\n🐦‍⬛ **DARKZONE GENESYS RP | STAFF TECHNIQUE** <@&1565343194479337472>  @everyone",
-      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1580196716303482961"
     }
   ]
 }
