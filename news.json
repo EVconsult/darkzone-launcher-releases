@@ -1,7 +1,14 @@
 {
   "_comment": "Auto-généré par dkz-announcements depuis le Discord DARKZONE. Ne pas éditer à la main.",
-  "_updated": "2026-12-14T13:13:23.815Z",
+  "_updated": "2026-12-14T13:16:43.162Z",
   "items": [
+    {
+      "date": "14 Déc · 14h16",
+      "channel": "annonces",
+      "title": "✅ **Serveur ON**",
+      "text": "MAJ InediaInfectedAI appliquée, tout est aligné.\n🔁 **Pensez à relancer votre launcher** pour repush les mods à jour avant de rejoindre.\nBon Roleplay 🔥\n<@&1565343194479337472>",
+      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1582023519200350312"
+    },
     {
       "date": "14 Déc · 14h13",
       "channel": "annonces",
@@ -68,13 +75,6 @@
       "text": "Pour éviter les malentendus RP et les litiges, voici la règle officielle :\n⚫🔴 **MASQUÉ = HOSTILE**\nBalaclava, bandana, shemag, respirateur, masque squelette, uniforme FSB → l'IA veut votre peau. Préparez-vous au combat.\n🟡🟢 **SANS MASQUE = NEUTRE ou PASSIF**\nVisage découvert → l'IA peut vous parler, troquer, fuir, ou simplement vivre sa vie. Lui tirer dessus sans provocation = faute RP.\n⚕️ **Masque chirurgical / N95 blanc** = **MÉDECIN / SAMARITAIN** (vient vous soigner)\n🧥 **Blouse médicale** = **MÉDECIN**\n👉 Règle officielle qui servira de référence en cas de litige. Fini les \"je savais pas si c'était un bandit\".\nBon jeu 🎮 <@&1565343194479337472>",
       "image": "https://cdn.discordapp.com/attachments/1491114626560294963/1580542077710639195/4c19e838-4090-4169-84cf-c8713592298e.png?ex=6b212004&is=6b1fce84&hm=5f2cd214d8192d037debedbd0650ea5a88ff1ddba9d388375f85261d2a6f918c&",
       "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1580542078050635876"
-    },
-    {
-      "date": "09 Déc · 21h50",
-      "channel": "annonces",
-      "title": "@everyone",
-      "text": "🟢 **Serveur UP** après MAJ du mod RZ_Core Framework\n👉 **Pensez à relancer votre launcher** pour pull la dernière version du mod.\nBon jeu ! 🎮",
-      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1580325912753479763"
     }
   ]
 }
