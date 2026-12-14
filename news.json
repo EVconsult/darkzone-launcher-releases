@@ -1,7 +1,14 @@
 {
   "_comment": "Auto-généré par dkz-announcements depuis le Discord DARKZONE. Ne pas éditer à la main.",
-  "_updated": "2026-12-14T11:56:01.195Z",
+  "_updated": "2026-12-14T13:13:18.722Z",
   "items": [
+    {
+      "date": "14 Déc · 14h13",
+      "channel": "annonces",
+      "title": "Arret serveur MJ mod IMEDIA a de suite arret deux minut…",
+      "text": "Arret serveur MJ mod IMEDIA a de suite arret deux minutes  <@&1565343194479337472>",
+      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1582022661834539039"
+    },
     {
       "date": "14 Déc · 12h55",
       "channel": "annonces",
@@ -68,13 +75,6 @@
       "title": "@everyone",
       "text": "🟢 **Serveur UP** après MAJ du mod RZ_Core Framework\n👉 **Pensez à relancer votre launcher** pour pull la dernière version du mod.\nBon jeu ! 🎮",
       "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1580325912753479763"
-    },
-    {
-      "date": "09 Déc · 21h48",
-      "channel": "annonces",
-      "title": "⚠️ **Arrêt serveur dans 1 min — MAJ mod**",
-      "text": "On met à jour le mod RZ_Core Framework (publié récemment sur Workshop).\n⏱️ **~3 min de downtime**, on revient tout de suite !\n🔧 Finissez votre action en cours et planquez-vous dans un spot safe 🛡️\n<@&1565343194479337472>",
-      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1580325209628483647"
     }
   ]
 }
