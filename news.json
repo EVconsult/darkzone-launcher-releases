@@ -1,7 +1,14 @@
 {
   "_comment": "Auto-généré par dkz-announcements depuis le Discord DARKZONE. Ne pas éditer à la main.",
-  "_updated": "2026-12-14T09:33:53.458Z",
+  "_updated": "2026-12-14T11:55:57.070Z",
   "items": [
+    {
+      "date": "14 Déc · 12h55",
+      "channel": "annonces",
+      "title": "🐦 **MAJ Forest Encounters**",
+      "text": "Petite mise à jour audio côté forêts :\n🔊 Les volées d'oiseaux ne décollent plus brutalement — vous entendrez d'abord des **cris d'alarme ou des bruissements** avant qu'elles s'envolent. Si vous quittez la zone à temps, elles se recalment.\n🔫 Pareil pendant un échange de tirs : un **son d'avertissement** précède désormais la première volée déclenchée.\nPlus d'immersion, moins de jumpscares.\nBon jeu 🔥\n<@&1565343194479337472>",
+      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1582003193674465444"
+    },
     {
       "date": "14 Déc · 10h33",
       "channel": "annonces",
@@ -44,7 +51,7 @@
       "channel": "annonces",
       "title": "🧟 **Équilibrage des Mutants** ⚖️",
       "text": "Suite à vos retours, on a rééquilibré les points de vie des mutants de la Zone.\nLes Snorks, BonCats, Sangliers, Izloms, Vers, Contrôleurs, Araignées et EMI étaient devenus de véritables éponges à balles — ils encaissaient trop de plomb avant de tomber.\nÀ partir du prochain restart, ils sont tous nettement moins tanky. Ils restent **dangereux et à prendre au sérieux**, mais un chargeur bien placé devrait maintenant suffire au lieu d'y vider toutes vos munitions.\nBon chasses à tous, et prudence quand même — la Zone ne pardonne pas. 🩸 <@&1565343194479337472>",
-      "image": "https://cdn.discordapp.com/attachments/1491114626560294963/1581078587535270008/4e0ff285-e02d-4bd3-8e98-8c6fbbbcd60d.png?ex=6b2070ae&is=6b1f1f2e&hm=d121f37a66594c051159d64026b9df22ee32c87d492be220d1cd1b4c691829e2&",
+      "image": "https://cdn.discordapp.com/attachments/1491114626560294963/1581078587535270008/4e0ff285-e02d-4bd3-8e98-8c6fbbbcd60d.png?ex=6b21196e&is=6b1fc7ee&hm=9d4d0f0615b95d8072bbca6aca5a8d0ad8bd116f97c3e8c29f4ae2dbee4e1c6c&",
       "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1581078587971338331"
     },
     {
@@ -52,7 +59,7 @@
       "channel": "annonces",
       "title": "🎭 **Nouvelle règle d'identification des IA**",
       "text": "Pour éviter les malentendus RP et les litiges, voici la règle officielle :\n⚫🔴 **MASQUÉ = HOSTILE**\nBalaclava, bandana, shemag, respirateur, masque squelette, uniforme FSB → l'IA veut votre peau. Préparez-vous au combat.\n🟡🟢 **SANS MASQUE = NEUTRE ou PASSIF**\nVisage découvert → l'IA peut vous parler, troquer, fuir, ou simplement vivre sa vie. Lui tirer dessus sans provocation = faute RP.\n⚕️ **Masque chirurgical / N95 blanc** = **MÉDECIN / SAMARITAIN** (vient vous soigner)\n🧥 **Blouse médicale** = **MÉDECIN**\n👉 Règle officielle qui servira de référence en cas de litige. Fini les \"je savais pas si c'était un bandit\".\nBon jeu 🎮 <@&1565343194479337472>",
-      "image": "https://cdn.discordapp.com/attachments/1491114626560294963/1580542077710639195/4c19e838-4090-4169-84cf-c8713592298e.png?ex=6b207744&is=6b1f25c4&hm=13c57bcc3ce36f1b0d3493f9dea148deccd93488c5bb155643c8e5b0138583d3&",
+      "image": "https://cdn.discordapp.com/attachments/1491114626560294963/1580542077710639195/4c19e838-4090-4169-84cf-c8713592298e.png?ex=6b212004&is=6b1fce84&hm=5f2cd214d8192d037debedbd0650ea5a88ff1ddba9d388375f85261d2a6f918c&",
       "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1580542078050635876"
     },
     {
@@ -68,13 +75,6 @@
       "title": "⚠️ **Arrêt serveur dans 1 min — MAJ mod**",
       "text": "On met à jour le mod RZ_Core Framework (publié récemment sur Workshop).\n⏱️ **~3 min de downtime**, on revient tout de suite !\n🔧 Finissez votre action en cours et planquez-vous dans un spot safe 🛡️\n<@&1565343194479337472>",
       "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1580325209628483647"
-    },
-    {
-      "date": "09 Déc · 20h53",
-      "channel": "annonces",
-      "title": "@everyone",
-      "text": "🟢 **SERVEUR UP !**\n🔄 La MAJ du mod est bien passée.\n👉 **Pensez à relancer votre launcher** (DZSA ou autre) pour qu'il pull la nouvelle version du mod.\nBon jeu à tous ! 🎮\n<@&1565343194479337472>",
-      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1580311391695413431"
     }
   ]
 }
