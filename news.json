@@ -1,7 +1,14 @@
 {
   "_comment": "Auto-généré par dkz-announcements depuis le Discord DARKZONE. Ne pas éditer à la main.",
-  "_updated": "2026-12-25T08:34:15.159Z",
+  "_updated": "2026-12-25T08:34:30.289Z",
   "items": [
+    {
+      "date": "25 Déc · 09h34",
+      "channel": "annonces",
+      "title": "🧪 Test bot 25/12 09:35",
+      "text": "🧪 Test bot 25/12 09:35",
+      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1585938764910301195"
+    },
     {
       "date": "24 Déc · 15h16",
       "channel": "annonces",
@@ -65,13 +72,6 @@
       "title": "🚨 **MAINTENANCE EXPRESS — Mod retiré**",
       "text": "Petit incident technique ce soir : la MAJ de **CS Mutant DayZ** publiée aujourd'hui à 18h44 a provoqué des crashs serveur à répétition malgré un boot propre.\n**Décision du staff** :\n🔴 **CS Mutant DayZ est retiré du serveur ce soir**\n🧟 Vous retrouverez quand même toute la gamme de mutants via **SFP** (Snork, Burer, Pauk, Flesh, Boar, Izlom, Controller, EMI, Catbayun, Tushkano, Worm, Spider) — déjà présents et équilibrés sur Antoria 💪\n👉 **Ce que vous devez faire :**\n1. **Fermez** complètement DayZ et le launcher\n2. **Rouvrez** le launcher — il va se synchroniser et retirer le mod\n3. Reconnectez-vous normalement\n⏰ **Serveur UP depuis 22h** — venez jouer !\nDésolé pour la gêne, on reste vigilants sur le mod. Si l'auteur corrige dans les prochains jours, on réévaluera.\nBon jeu à tous 🎮\n— Le staff DARKZONE GENESYS <@&1565343194479337472>",
       "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1583952634333626411"
-    },
-    {
-      "date": "19 Déc · 21h32",
-      "channel": "annonces",
-      "title": "🔄 **MAJ MOD — Relance ton launcher**",
-      "text": "Petite MAJ de **CS Mutant DayZ** côté serveur :\n🐛 Fix crash client lié aux suit zombies\n🎒 Loot des mutants morts à nouveau accessible\n🔊 Sons des mutants corrigés\n👉 **Relance ton launcher** pour télécharger la MAJ avant de rejoindre le serveur.\nMerci à tous — bon jeu ! 🎮 <@&1565343194479337472>",
-      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1583945180044861672"
     }
   ]
 }
