@@ -1,80 +1,77 @@
 {
   "_comment": "Auto-généré par dkz-announcements depuis le Discord DARKZONE. Ne pas éditer à la main.",
-  "_updated": "2026-12-14T13:17:23.204Z",
+  "_updated": "2026-12-25T08:34:15.159Z",
   "items": [
     {
-      "date": "14 Déc · 14h16",
+      "date": "24 Déc · 15h16",
       "channel": "annonces",
-      "title": "✅ **Serveur ON**",
-      "text": "MAJ InediaInfectedAI appliquée, tout est aligné.\n🔁 **Pensez à relancer votre launcher** pour repush les mods à jour avant de rejoindre.\nBon Roleplay 🔥\n<@&1565343194479337472>",
-      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1582023519200350312"
+      "title": "✅ Serveur ON — MAJ @InediaInfectedAI déployée 🧟",
+      "text": "Pensez à relancer Steam si pas déjà fait.\nBon jeu et bon réveillon 🎄🍻<@&1565343194479337472>",
+      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1585662545501626522"
     },
     {
-      "date": "14 Déc · 14h13",
+      "date": "24 Déc · 14h57",
       "channel": "annonces",
-      "title": "Arret serveur MJ mod IMEDIA a de suite arret deux minut…",
-      "text": "Arret serveur MJ mod IMEDIA a de suite arret deux minutes  <@&1565343194479337472>",
-      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1582022661834539039"
+      "title": "⚠️ Arrêt serveur dans 2 minutes pour MAJ mod @InediaInfectedAI 🧟",
+      "text": "Fixes memory leaks + animations zombies. Reco dans ~5 min.\n👉 Relancez Steam pour que le mod se mette à jour avant de reco  <@&1565343194479337472>",
+      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1585657686932856874"
     },
     {
-      "date": "14 Déc · 12h55",
+      "date": "23 Déc · 16h05",
       "channel": "annonces",
-      "title": "🐦 **MAJ Forest Encounters**",
-      "text": "Petite mise à jour audio côté forêts :\n🔊 Les volées d'oiseaux ne décollent plus brutalement — vous entendrez d'abord des **cris d'alarme ou des bruissements** avant qu'elles s'envolent. Si vous quittez la zone à temps, elles se recalment.\n🔫 Pareil pendant un échange de tirs : un **son d'avertissement** précède désormais la première volée déclenchée.\nPlus d'immersion, moins de jumpscares.\nBon jeu 🔥\n<@&1565343194479337472>",
-      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1582003193674465444"
+      "title": "⚙️ **INFO WHITELIST — Patience demandée**",
+      "text": "Hello survivants 👋\nCFTools (notre outil d'administration serveur) est actuellement en pleine mise à jour de son infrastructure.\nConséquence directe : **toutes les procédures de whitelist sont temporairement suspendues** le temps que la MAJ se termine.\nSi tu es en attente d'accès au serveur, pas d'inquiétude :\n→ Ta demande reste bien en file\n→ On la traitera dès que CFTools sera de nouveau opérationnel\n→ Aucune place ne sera perdue\nMerci pour votre patience, on reprend la whitelist dès la fin de la MAJ et on vous tient au courant ici.\n— Le Staff DARKZONE GENESYS 🫡 <@&1565341963706962011> <@&1565342625043714100> <@&1565342790181851206> <@&1565343194479337472>",
+      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1585312349626048654"
     },
     {
-      "date": "14 Déc · 10h33",
+      "date": "23 Déc · 00h05",
       "channel": "annonces",
-      "title": "🔧 **Mise à jour IA du serveur**",
-      "text": "Les IA hostiles (Crimson, Highwaymen, embuscades, Bloodhounds...) ont reçu un gros patch cette nuit :\n⚔️ **Combats inter-factions rééquilibrés** — les factions se tapent dessus à armes égales, attendez-vous à des échauffourées plus brutales sur le terrain.\n🔪 **Arme de mêlée fallback** — quand une IA épuise ses munitions, elle sort son couteau/hache et continue. Plus de bandits qui restent plantés sans rien faire.\n🛠️ Fix d'un crash serveur sur gros modpacks aussi au passage.\nBon jeu sur Antoria 🔥 <@&1565343194479337472>",
-      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1581967442375082076"
+      "title": "⚓ **MAJ MOD GHOSTZ v0.9.0 — ÇA CASSE À BORD !**",
+      "text": "L'équipe Ghostz pousse une nouvelle version et DARKZONE embarque 🫡\n🛶 **NOUVEAUX BATEAUX & PLANCHES**\n→ **Canoë canadien** (2 places)\n→ **Canoë en rondins** CRAFTABLE : 2 rondins + 1 corde + 20 clous 🪵\n→ **Pagaie taillée main** CRAFTABLE : 2 planches + 5 clous + 1 hachette\n→ **Paddle board** avec longue pagaie\n→ **Planche à voile** avec vent réel (voile, virements, empannages !)\n🛳️ **GROS NAVIRES**\n→ **Prison Ship** enfin jouable : murs rebouchés, portes + escaliers ajoutés\n→ **Coastguard Cutter** : pièces + escaliers complétés\n→ **Frégate & Super Yacht** : passe de détail\n→ Les gros bateaux : frigos / congélateurs / lave-linge / sèche-linge / lampes refaits\n→ Cuisinières = plus besoin de gaz\n━━━━━━━━━━━━━━━━━━━━\n🔧 **À FAIRE AVANT DE JOUER**\n1. Ferme ton launcher DKZ\n2. Relance-le → MAJ auto en 10 secondes ⏱️\n3. Reco au serveur\n━━━━━━━━━━━━━━━━━━━━\n*Les survivants qui savent tailler du bois auront un pas d'avance sur le fleuve.* 🪵🛶\n— Le Staff <@&1565343194479337472>",
+      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1585070723091922985"
     },
     {
-      "date": "12 Déc · 20h41",
+      "date": "21 Déc · 11h34",
       "channel": "annonces",
-      "title": "Salut les <@&1565343194479337472> !",
-      "text": "Nous vous attendons nombreux ce soir pour une grande session de RP !\nPour celles et ceux qui n’ont pas remis les pieds sur le serveur depuis quelques jours, voire quelques semaines, c’est l’occasion idéale de découvrir tout le travail accompli ainsi que les nombreuses nouveautés installées sur le serveur ces derniers jours!\nDe belles évolutions qui viendront enrichir et diversifier votre expérience de jeu sur DarkZone Genesys !\nAlors, venez nombreux et nombreuses ! C’est le moment de nous retrouver, de faire vivre le serveur et de nous rassembler autour du RP !\nOn compte sur vous !",
-      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1581395572235960430"
+      "title": "🚀 **MAJ LAUNCHER v2.0.7 — ÇA DÉBARQUE !**",
+      "text": "Hop, on remet à niveau votre launcher DKZ 🫡\n✅ **Synchro mods serveur à jour** → plus de kick BattlEye 🛡️\n➕ **@GhostzChoices** → nouveau système de crafting + workbenches\n➕ **@GhostzDinghy** → 9 bateaux débarquent sur Antoria 🚣⛵\n➖ Nettoyage de 5 mods obsolètes (CS_Mutant_DayZ, cookz, SampanBoat,\nAIBandits, AIB_Unleashed) — vive le karcher 🧹\n━━━━━━━━━━━━━━━━━━━━━━━━\n🔧 **À FAIRE AVANT DE JOUER**\n1. Ferme ton launcher DKZ\n2. Relance-le → MAJ auto en 10 secondes ⏱️\n3. Reco serveur et en avant la survie 🧟\n━━━━━━━━━━━━━━━━━━━━━━━━\n*Antoria n'attend pas, et le Kayak non plus.* 🛶\n<@&1565343194479337472>\n— Le Staff",
+      "image": "https://cdn.discordapp.com/attachments/1491114626560294963/1584519497568620574/bea490a1-d33d-46fe-93c4-da24a4099876.png?ex=6b2eef87&is=6b2d9e07&hm=3f201b5a4c9fb8319c88ee02884066abd100b6a03bc505255b4835c915331608&",
+      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1584519499523031160"
     },
     {
-      "date": "12 Déc · 10h27",
+      "date": "20 Déc · 23h31",
       "channel": "annonces",
-      "title": "☠️ LES PRÉDATEURS DE LA ZONE",
-      "text": "Certains habitants de la Zone ne cherchent ni votre compagnie ni votre aide. Ils convoitent votre équipement, votre vie… ou votre tête.\n⚠️ **RÈGLE D'OR : MASQUE = IA HOSTILE.**\nPréparez-vous à combattre, à négocier ou à fuir.\n━━━━━━━━━━━━━━━━━\n⚫ **LES CRIMSON**\nLourdement équipés et coordonnés. Ils tirent à vue, sans sommation. Aucune négociation possible.\n🔴 **LES BANDITS (Highwaymen)**\nSpécialistes du racket sur les routes. Coopérer et abandonner votre équipement pourrait vous sauver la vie.\n🔴 **LES EMBUSCADES (HeatAmbushes)**\nDes prédateurs opportunistes qui frappent sans avertissement lorsque vous êtes vulnérable.\n🔴 **LES VAUTOURS (Vultures)**\nAttirés par les combats, ils dépouillent les morts et s'attaquent aux survivants affaiblis.\n🐺 **LES BLOODHOUNDS**\nDes escouades accompagnées de chiens de traque K9, lancées à la poursuite des survivants ayant commis des crimes graves. Vous êtes désormais leur proie.\n🎯 **LES NEMESIS**\nUn ennemi personnel, patient et déterminé. Il vous traque, vous observe et attend son heure. Sa mission ne prendra fin qu'à votre mort ou à la sienne.\n━━━━━━━━━━━━━━━━━\n⚖️ **LE SYSTÈME DE KARMA**\nMeurtres de civils, agressions, vols, trahisons… vos actes alimentent votre niveau de menace.\nLes conséquences peuvent être terribles :\n• Déclenchement d'une traque des Bloodhounds.\n• Apparition d'un Nemesis.\n• Hostilité accrue des factions.\nVous êtes libres de vos choix, mais pas de leurs conséquences.\n━━━━━━━━━━━━━━━━━\n🧭 **SURVIVRE DANS LA ZONE**\nObservez, restez vigilants, privilégiez les déplacements en groupe et ne sous-estimez jamais vos adversaires.\n**Désormais, vous n'êtes plus seulement les chasseurs. Vous pouvez aussi devenir les proies.**\nBonne chasse… ou bonne fuite.\n☢️ **DARKZONE GENESYS | CHAPITRE II**\n**LE FACTEUR HUMAIN**",
-      "image": "https://cdn.discordapp.com/attachments/1491114626560294963/1581240991090868315/6600429c-6f95-4471-885f-dd825474ee0c.png?ex=6b2107ee&is=6b1fb66e&hm=5a36fbda0de9779413d2811cd900ae7b173175b2420a6f74042c6c66b5c5252a&",
-      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1581240991653044245"
+      "title": "⚓ **MAJ LAUNCHER — DES BATEAUX DÉBARQUENT !**",
+      "text": "Allez on relance le launcher 🫡\n✅ Nouveau mod **Ghostz Boats** installé → 9 bateaux débarquent sur Antoria 🚣⛵\n✅ MAJ vers la v0.6.0 ce soir — fix des bugs d'actions (bail, patch, moorings, crew)\n━━━━━━━━━━━━━━━━━━━━━━━━\n🧠 **CE SOIR ÇA COMMENCE DOUCEMENT**\nQuelques **kayaks** se cachent au fil des rivières et des lacs d'Antoria 🛶\nPas encore le grand large — faut mériter de voir les voiles 👀\n━━━━━━━━━━━━━━━━━━━━━━━━\n🔧 **À FAIRE AVANT DE JOUER**\n1. Ferme le launcher DARKZONE\n2. Relance-le → MAJ auto du mod\n3. Reco serveur et en avant 🧟\n━━━━━━━━━━━━━━━━━━━━━━━━\n*Antoria ne dort jamais.* <@&1565343194479337472>",
+      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1584337520156741713"
     },
     {
-      "date": "12 Déc · 10h19",
+      "date": "20 Déc · 09h51",
       "channel": "annonces",
-      "title": "🤝 LES HABITANTS DE LA ZONE",
-      "text": "La Zone n'est pas uniquement peuplée d'ennemis. Certains errent, d'autres fuient, soignent, commercent ou tentent simplement de survivre.\n⚠️ **RÈGLE D'OR : PAS DE MASQUE = PAS D'ENNEMI.**\nUn visage découvert désigne une IA passive ou neutre. Toute attaque injustifiée engage votre responsabilité RP.\n━━━━━━━━━━━━━━━━━\n🟢 **LES PASSIFS : NON HOSTILES**\n🚶 **Vagabonds :** errent, campent et acceptent vos dons.\n🧳 **Réfugiés :** voyagent en groupe sous escorte. Vous pouvez les accompagner.\n🩹 **Blessés / SOS :** demandent de l'aide et peuvent vous récompenser.\n📬 **Messagers :** transportent des informations et pratiquent le petit troc.\n🚗 **Autostoppeurs :** peuvent vous suivre jusqu'à leur destination.\n⚕️ **Bons Samaritains :** soignent gratuitement selon leur stock et acceptent vos dons médicaux.\n━━━━━━━━━━━━━━━━━\n🟡 **LES NEUTRES : HOSTILES SI PROVOQUÉS**\n🎖️ **Déserteurs :** proposent du troc d'armes, de munitions et d'équipements militaires.\n🏚️ **Reclus :** défendent leur refuge. Négociez avant d'entrer.\n🏘️ **Squatteurs :** vivent en communauté, protègent leur territoire et échangent parfois des informations.\n━━━━━━━━━━━━━━━━━\n💬 **COMMENT INTERAGIR ?**\nApprochez calmement, arme baissée, visez le personnage et cliquez pour ouvrir le dialogue : parler, donner, troquer ou demander de vous suivre, selon l'IA.\n⚠️ **ATTENTION AUX CONSÉQUENCES**\nLe KOS injustifié est interdit. Agresser un Samaritain, voler un Messager ou pénétrer de force dans un refuge peut avoir de lourdes conséquences RP.\nCes personnages ne sont pas de simples distributeurs de loot. Ils font partie intégrante de l'univers GENESYS.\n**La Zone se souvient de ce que vous faites à ceux qui ne peuvent pas se défendre.**\n☢️ **DARKZONE GENESYS | CHAPITRE II**\n**LE FACTEUR HUMAIN** <@&1565343194479337472>",
-      "image": "https://cdn.discordapp.com/attachments/1491114626560294963/1581239009928019988/472c8a8f-3f64-4b01-8f2d-450cd46aa827.png?ex=6b210615&is=6b1fb495&hm=48020662d4d9865fba02e9798cc1840882561634e11d315cd79720e5faebbc13&",
-      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1581239010402242610"
+      "title": "🛡️ **ÇA REPART !**",
+      "text": "Bon, après 2 jours de combat contre les crashs, on est tranquilles 🫡\n✅ VPS stabilisé chez Vikix — plus de coupures le soir\n✅ Backup auto du serveur toutes les 30 min (on ne reperdra RIEN)\n✅ **Ghostz Choices installé** → nouveau système de crafting HARDCORE 🔨\n━━━━━━━━━━━━━━━━━━━━━━━━\n🧰 **AU PROGRAMME**\n▸ Recyclage de tout ce qui est ruined (metal, cuir, tissu, plastique...)\n▸ Repairs avec patches (pots, radios, bouteilles, fringues)\n▸ Bundles pour transporter votre loot\n▸ Teintures (wellies noires, sacs black, hoodies gris 🖤)\n▸ Compost, soap, worm farm pour les agriculteurs\n⏱️ Craft à **40s** parce que HARDCORE baby\n━━━━━━━━━━━━━━━━━━━━━━━━\n📦 **WORKBENCHES = DEMANDE RP**\nLes workbenches **ne se craftent pas**. Le staff les livre.\nOuvre un ticket **#demande-expedition** avec :\n▸ Pseudo + coords de ta base\n▸ Workbench voulu\n▸ Un peu de RP (fais-nous rêver 😎)\n━━━━━━━━━━━━━━━━━━━━━━━━\nLes notes joueurs d'avant hier sont perdues (merci le crash)\n→ réécrivez-les, on y peut rien 🫠\nAllez, à ce soir sur Antoria 🧟‍♂️\n— Le Staff <@&1565343194479337472>",
+      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1584131093223968808"
     },
     {
-      "date": "12 Déc · 10h17",
+      "date": "19 Déc · 22h31",
       "channel": "annonces",
-      "title": "🌲 **Mise à jour mod — Forest Encounters v0.2.0** 🦅",
-      "text": "Le mod qui donne vie à nos forêts vient de passer en v0.2.0. Voici ce qui change pour vous dans la Zone :\n━━━━━━━━━━━━━━━━━\n🌳 **Les forêts se comportent comme de vraies forêts**\nLes volées d'oiseaux ne décollent plus depuis n'importe quel coin de terrain nu — maintenant elles s'envolent **depuis les arbres eux-mêmes**, exactement comme dans la vraie vie. Un coup de feu dans les bois fait s'envoler les oiseaux de l'arbre le plus proche du tireur. Discret, naturel, immersif.\n━━━━━━━━━━━━━━━━━\n🦅 **Les Corbeaux Charognards — réécrits**\nVous avez tué quelqu'un ? Un animal ? Un infecté ? Les charognards vont tourner au-dessus.\n- Les cercles qu'ils forment sont **moins parfaits, plus chaotiques** — comme dans la nature. Plus de \"rond mathématique\" dans le ciel.\n- Trois comportements de vol possibles : **nuée dense, nuée éparpillée, nuée fine**. Chaque cadavre attire un type différent, donnant un indice sur la taille de la mort.\n- Plusieurs morts proches = **un seul grand cercle étendu** au lieu de plusieurs qui se superposent.\n- Les corbeaux posés au sol ne s'envolent plus bêtement dès que vous êtes dans la zone. Ils restent, vous observent. Pour les faire redécoller, il faut s'éloigner puis revenir.\n- Si vous étiez déjà sur place quand la mort a eu lieu, plus de scatter de panique — logique.\n━━━━━━━━━━━━━━━━━\n🎭 **Pour le RP ça change quoi ?**\n- Un cercle de charognards dans le ciel = **quelqu'un est mort là**. Enquêtez, pillez, ou fuyez — à vous de voir.\n- Des oiseaux qui s'envolent brutalement d'un bosquet = **quelqu'un vient de tirer** ou de se déplacer. Nouveau signal visuel à surveiller.\n- La taille et la densité du cercle vous disent si c'est un petit kill ou un carnage.\n━━━━━━━━━━━━━━━━━\n🩸 La Zone respire, elle vit, elle observe. Soyez attentifs — la nature raconte toujours quelque chose. <@&1565343194479337472>",
-      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1581238461648736361"
+      "title": "🚨 **INCIDENT MAJEUR — Lecture obligatoire**",
+      "text": "@everyone\nUn fichier serveur stockant les **portes et éléments de fortifications custom** (BuildingFortifications, R22R) s'est corrompu suite à un arrêt non-gracieux. Malgré nos tentatives de restauration, nous n'avons pas pu récupérer ces données.\n**IMPACTÉ** :\n🚪 Portes et éléments **Fortifications custom** disparus\n(portes blindées, fences barbelés, éléments anti-breach, etc.)\n**INTACT** ✅ :\n🏠 Les murs, fences, tentes vanilla restent en place\n📦 Vos contenants et leur contenu sont intacts\n🧍 Votre perso (inventaire, santé, skills, argent) intact\n🚗 Vos véhicules et cargo intacts\n**COMPENSATION STAFF** 💪 :\nLe staff va **vous refait les portes de suites ** via spawn admin, à l'identique.\n📝 **Ce que vous devez faire** :\n1. Ouvrez un ticket **\n⏰ Le serveur est **UP** — rejoignez quand vous voulez\nOn dit pas merci a CS mutant\nDésolés sincèrement pour l'incident.\n— Le staff DARKZONE GENESYS <@&1565343194479337472>",
+      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1583960011372232819"
     },
     {
-      "date": "11 Déc · 23h41",
+      "date": "19 Déc · 22h02",
       "channel": "annonces",
-      "title": "🧟 **Équilibrage des Mutants** ⚖️",
-      "text": "Suite à vos retours, on a rééquilibré les points de vie des mutants de la Zone.\nLes Snorks, BonCats, Sangliers, Izloms, Vers, Contrôleurs, Araignées et EMI étaient devenus de véritables éponges à balles — ils encaissaient trop de plomb avant de tomber.\nÀ partir du prochain restart, ils sont tous nettement moins tanky. Ils restent **dangereux et à prendre au sérieux**, mais un chargeur bien placé devrait maintenant suffire au lieu d'y vider toutes vos munitions.\nBon chasses à tous, et prudence quand même — la Zone ne pardonne pas. 🩸 <@&1565343194479337472>",
-      "image": "https://cdn.discordapp.com/attachments/1491114626560294963/1581078587535270008/4e0ff285-e02d-4bd3-8e98-8c6fbbbcd60d.png?ex=6b21196e&is=6b1fc7ee&hm=9d4d0f0615b95d8072bbca6aca5a8d0ad8bd116f97c3e8c29f4ae2dbee4e1c6c&",
-      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1581078587971338331"
+      "title": "🚨 **MAINTENANCE EXPRESS — Mod retiré**",
+      "text": "Petit incident technique ce soir : la MAJ de **CS Mutant DayZ** publiée aujourd'hui à 18h44 a provoqué des crashs serveur à répétition malgré un boot propre.\n**Décision du staff** :\n🔴 **CS Mutant DayZ est retiré du serveur ce soir**\n🧟 Vous retrouverez quand même toute la gamme de mutants via **SFP** (Snork, Burer, Pauk, Flesh, Boar, Izlom, Controller, EMI, Catbayun, Tushkano, Worm, Spider) — déjà présents et équilibrés sur Antoria 💪\n👉 **Ce que vous devez faire :**\n1. **Fermez** complètement DayZ et le launcher\n2. **Rouvrez** le launcher — il va se synchroniser et retirer le mod\n3. Reconnectez-vous normalement\n⏰ **Serveur UP depuis 22h** — venez jouer !\nDésolé pour la gêne, on reste vigilants sur le mod. Si l'auteur corrige dans les prochains jours, on réévaluera.\nBon jeu à tous 🎮\n— Le staff DARKZONE GENESYS <@&1565343194479337472>",
+      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1583952634333626411"
     },
     {
-      "date": "10 Déc · 12h09",
+      "date": "19 Déc · 21h32",
       "channel": "annonces",
-      "title": "🎭 **Nouvelle règle d'identification des IA**",
-      "text": "Pour éviter les malentendus RP et les litiges, voici la règle officielle :\n⚫🔴 **MASQUÉ = HOSTILE**\nBalaclava, bandana, shemag, respirateur, masque squelette, uniforme FSB → l'IA veut votre peau. Préparez-vous au combat.\n🟡🟢 **SANS MASQUE = NEUTRE ou PASSIF**\nVisage découvert → l'IA peut vous parler, troquer, fuir, ou simplement vivre sa vie. Lui tirer dessus sans provocation = faute RP.\n⚕️ **Masque chirurgical / N95 blanc** = **MÉDECIN / SAMARITAIN** (vient vous soigner)\n🧥 **Blouse médicale** = **MÉDECIN**\n👉 Règle officielle qui servira de référence en cas de litige. Fini les \"je savais pas si c'était un bandit\".\nBon jeu 🎮 <@&1565343194479337472>",
-      "image": "https://cdn.discordapp.com/attachments/1491114626560294963/1580542077710639195/4c19e838-4090-4169-84cf-c8713592298e.png?ex=6b212004&is=6b1fce84&hm=5f2cd214d8192d037debedbd0650ea5a88ff1ddba9d388375f85261d2a6f918c&",
-      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1580542078050635876"
+      "title": "🔄 **MAJ MOD — Relance ton launcher**",
+      "text": "Petite MAJ de **CS Mutant DayZ** côté serveur :\n🐛 Fix crash client lié aux suit zombies\n🎒 Loot des mutants morts à nouveau accessible\n🔊 Sons des mutants corrigés\n👉 **Relance ton launcher** pour télécharger la MAJ avant de rejoindre le serveur.\nMerci à tous — bon jeu ! 🎮 <@&1565343194479337472>",
+      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1583945180044861672"
     }
   ]
 }
