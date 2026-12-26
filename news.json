@@ -1,7 +1,14 @@
 {
   "_comment": "Auto-généré par dkz-announcements depuis le Discord DARKZONE. Ne pas éditer à la main.",
-  "_updated": "2026-12-26T17:03:45.977Z",
+  "_updated": "2026-12-26T18:54:49.921Z",
   "items": [
+    {
+      "date": "26 Déc · 19h54",
+      "channel": "annonces",
+      "title": "@everyone ✅ **SERVEUR ON** 🟢",
+      "text": "Désolé pour l'attente les survivants 🙏\nGrosse **MAJ QoL_AI** à digérer aujourd'hui — autant vous dire qu'elle m'a bien fait transpirer 😅 — et en bonus, un impératif boulot que je ne pouvais pas repousser (la Zone nourrit pas ses admins, faut bien).\n➡️ Tout est à jour, tout est aligné, le serveur tourne nickel\n➡️ **Pensez à relancer votre launcher** pour récupérer les mods à jour avant de reco\nPromis, ça ne se reproduira plus (ou disons… le moins possible 😉)\nMerci pour votre patience et votre compréhension, vous êtes des champions 🫡\n**Bon jeu à tous — et bonne survie** 🔥🎄\n— Le Staff DKZ <@&1565343194479337472>",
+      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1586457263059636357"
+    },
     {
       "date": "25 Déc · 09h34",
       "channel": "annonces",
@@ -65,13 +72,6 @@
       "title": "🚨 **INCIDENT MAJEUR — Lecture obligatoire**",
       "text": "@everyone\nUn fichier serveur stockant les **portes et éléments de fortifications custom** (BuildingFortifications, R22R) s'est corrompu suite à un arrêt non-gracieux. Malgré nos tentatives de restauration, nous n'avons pas pu récupérer ces données.\n**IMPACTÉ** :\n🚪 Portes et éléments **Fortifications custom** disparus\n(portes blindées, fences barbelés, éléments anti-breach, etc.)\n**INTACT** ✅ :\n🏠 Les murs, fences, tentes vanilla restent en place\n📦 Vos contenants et leur contenu sont intacts\n🧍 Votre perso (inventaire, santé, skills, argent) intact\n🚗 Vos véhicules et cargo intacts\n**COMPENSATION STAFF** 💪 :\nLe staff va **vous refait les portes de suites ** via spawn admin, à l'identique.\n📝 **Ce que vous devez faire** :\n1. Ouvrez un ticket **\n⏰ Le serveur est **UP** — rejoignez quand vous voulez\nOn dit pas merci a CS mutant\nDésolés sincèrement pour l'incident.\n— Le staff DARKZONE GENESYS <@&1565343194479337472>",
       "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1583960011372232819"
-    },
-    {
-      "date": "19 Déc · 22h02",
-      "channel": "annonces",
-      "title": "🚨 **MAINTENANCE EXPRESS — Mod retiré**",
-      "text": "Petit incident technique ce soir : la MAJ de **CS Mutant DayZ** publiée aujourd'hui à 18h44 a provoqué des crashs serveur à répétition malgré un boot propre.\n**Décision du staff** :\n🔴 **CS Mutant DayZ est retiré du serveur ce soir**\n🧟 Vous retrouverez quand même toute la gamme de mutants via **SFP** (Snork, Burer, Pauk, Flesh, Boar, Izlom, Controller, EMI, Catbayun, Tushkano, Worm, Spider) — déjà présents et équilibrés sur Antoria 💪\n👉 **Ce que vous devez faire :**\n1. **Fermez** complètement DayZ et le launcher\n2. **Rouvrez** le launcher — il va se synchroniser et retirer le mod\n3. Reconnectez-vous normalement\n⏰ **Serveur UP depuis 22h** — venez jouer !\nDésolé pour la gêne, on reste vigilants sur le mod. Si l'auteur corrige dans les prochains jours, on réévaluera.\nBon jeu à tous 🎮\n— Le staff DARKZONE GENESYS <@&1565343194479337472>",
-      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1583952634333626411"
     }
   ]
 }
