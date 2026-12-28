@@ -1,7 +1,14 @@
 {
   "_comment": "Auto-généré par dkz-announcements depuis le Discord DARKZONE. Ne pas éditer à la main.",
-  "_updated": "2026-12-28T20:06:03.656Z",
+  "_updated": "2026-12-28T23:19:20.282Z",
   "items": [
+    {
+      "date": "29 Déc · 00h19",
+      "channel": "annonces",
+      "title": "🚤 SERVEUR OK",
+      "text": "Fermez et relancez le launcher DARKZONE pour vous reconnecter.\nBonne session 🫡\n<@&1565343194479337472>",
+      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1587248604030967869"
+    },
     {
       "date": "28 Déc · 21h06",
       "channel": "annonces",
@@ -63,15 +70,8 @@
       "channel": "annonces",
       "title": "🚀 **MAJ LAUNCHER v2.0.7 — ÇA DÉBARQUE !**",
       "text": "Hop, on remet à niveau votre launcher DKZ 🫡\n✅ **Synchro mods serveur à jour** → plus de kick BattlEye 🛡️\n➕ **@GhostzChoices** → nouveau système de crafting + workbenches\n➕ **@GhostzDinghy** → 9 bateaux débarquent sur Antoria 🚣⛵\n➖ Nettoyage de 5 mods obsolètes (CS_Mutant_DayZ, cookz, SampanBoat,\nAIBandits, AIB_Unleashed) — vive le karcher 🧹\n━━━━━━━━━━━━━━━━━━━━━━━━\n🔧 **À FAIRE AVANT DE JOUER**\n1. Ferme ton launcher DKZ\n2. Relance-le → MAJ auto en 10 secondes ⏱️\n3. Reco serveur et en avant la survie 🧟\n━━━━━━━━━━━━━━━━━━━━━━━━\n*Antoria n'attend pas, et le Kayak non plus.* 🛶\n<@&1565343194479337472>\n— Le Staff",
-      "image": "https://cdn.discordapp.com/attachments/1491114626560294963/1584519497568620574/bea490a1-d33d-46fe-93c4-da24a4099876.png?ex=6b338cc7&is=6b323b47&hm=66fcc41f3ad8aee777ad90c3283dbb0cef16f1f1dafac86a06ba2a47b1121f11&",
+      "image": "https://cdn.discordapp.com/attachments/1491114626560294963/1584519497568620574/bea490a1-d33d-46fe-93c4-da24a4099876.png?ex=6b343587&is=6b32e407&hm=9efd59d943dc5833e715c1aded41047166cf07b3af20e68a6974e553d7549cc9&",
       "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1584519499523031160"
-    },
-    {
-      "date": "20 Déc · 23h31",
-      "channel": "annonces",
-      "title": "⚓ **MAJ LAUNCHER — DES BATEAUX DÉBARQUENT !**",
-      "text": "Allez on relance le launcher 🫡\n✅ Nouveau mod **Ghostz Boats** installé → 9 bateaux débarquent sur Antoria 🚣⛵\n✅ MAJ vers la v0.6.0 ce soir — fix des bugs d'actions (bail, patch, moorings, crew)\n━━━━━━━━━━━━━━━━━━━━━━━━\n🧠 **CE SOIR ÇA COMMENCE DOUCEMENT**\nQuelques **kayaks** se cachent au fil des rivières et des lacs d'Antoria 🛶\nPas encore le grand large — faut mériter de voir les voiles 👀\n━━━━━━━━━━━━━━━━━━━━━━━━\n🔧 **À FAIRE AVANT DE JOUER**\n1. Ferme le launcher DARKZONE\n2. Relance-le → MAJ auto du mod\n3. Reco serveur et en avant 🧟\n━━━━━━━━━━━━━━━━━━━━━━━━\n*Antoria ne dort jamais.* <@&1565343194479337472>",
-      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1584337520156741713"
     }
   ]
 }
