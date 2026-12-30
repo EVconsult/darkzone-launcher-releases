@@ -1,7 +1,14 @@
 {
   "_comment": "Auto-généré par dkz-announcements depuis le Discord DARKZONE. Ne pas éditer à la main.",
-  "_updated": "2026-12-30T17:04:12.021Z",
+  "_updated": "2026-12-30T17:44:17.378Z",
   "items": [
+    {
+      "date": "30 Déc · 18h44",
+      "channel": "annonces",
+      "title": "<@&1565343194479337472> ⏸️ ARRÊT SERVEUR DANS 10 MINUTES",
+      "text": "Petite maintenance pour appliquer les MAJ des mods **Terje** et **QoL_AI** 🔧\n➡️ Pensez à rejoindre un abri ou terminer votre action en cours\n🕐 Retour prévu dans ~15-20 min\nMerci de votre patience 🫡\n— Staff DKZ",
+      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1587889061815918596"
+    },
     {
       "date": "29 Déc · 13h02",
       "channel": "annonces",
@@ -65,13 +72,6 @@
       "title": "⚙️ **INFO WHITELIST — Patience demandée**",
       "text": "Hello survivants 👋\nCFTools (notre outil d'administration serveur) est actuellement en pleine mise à jour de son infrastructure.\nConséquence directe : **toutes les procédures de whitelist sont temporairement suspendues** le temps que la MAJ se termine.\nSi tu es en attente d'accès au serveur, pas d'inquiétude :\n→ Ta demande reste bien en file\n→ On la traitera dès que CFTools sera de nouveau opérationnel\n→ Aucune place ne sera perdue\nMerci pour votre patience, on reprend la whitelist dès la fin de la MAJ et on vous tient au courant ici.\n— Le Staff DARKZONE GENESYS 🫡 <@&1565341963706962011> <@&1565342625043714100> <@&1565342790181851206> <@&1565343194479337472>",
       "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1585312349626048654"
-    },
-    {
-      "date": "23 Déc · 00h05",
-      "channel": "annonces",
-      "title": "⚓ **MAJ MOD GHOSTZ v0.9.0 — ÇA CASSE À BORD !**",
-      "text": "L'équipe Ghostz pousse une nouvelle version et DARKZONE embarque 🫡\n🛶 **NOUVEAUX BATEAUX & PLANCHES**\n→ **Canoë canadien** (2 places)\n→ **Canoë en rondins** CRAFTABLE : 2 rondins + 1 corde + 20 clous 🪵\n→ **Pagaie taillée main** CRAFTABLE : 2 planches + 5 clous + 1 hachette\n→ **Paddle board** avec longue pagaie\n→ **Planche à voile** avec vent réel (voile, virements, empannages !)\n🛳️ **GROS NAVIRES**\n→ **Prison Ship** enfin jouable : murs rebouchés, portes + escaliers ajoutés\n→ **Coastguard Cutter** : pièces + escaliers complétés\n→ **Frégate & Super Yacht** : passe de détail\n→ Les gros bateaux : frigos / congélateurs / lave-linge / sèche-linge / lampes refaits\n→ Cuisinières = plus besoin de gaz\n━━━━━━━━━━━━━━━━━━━━\n🔧 **À FAIRE AVANT DE JOUER**\n1. Ferme ton launcher DKZ\n2. Relance-le → MAJ auto en 10 secondes ⏱️\n3. Reco au serveur\n━━━━━━━━━━━━━━━━━━━━\n*Les survivants qui savent tailler du bois auront un pas d'avance sur le fleuve.* 🪵🛶\n— Le Staff <@&1565343194479337472>",
-      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1585070723091922985"
     }
   ]
 }
