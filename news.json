@@ -1,13 +1,20 @@
 {
   "_comment": "Auto-généré par dkz-announcements depuis le Discord DARKZONE. Ne pas éditer à la main.",
-  "_updated": "2026-12-31T16:04:02.875Z",
+  "_updated": "2026-12-31T23:19:01.525Z",
   "items": [
+    {
+      "date": "01 Jan · 00h18",
+      "channel": "annonces",
+      "title": "🌅 NOUVELLE GRILLE VOTE REWARDS - JANVIER 2027",
+      "text": "« L'AUBE DES CHAPITRES »\nLe classement de décembre est archivé. Vos votes repartent à zéro.\nLe Chapitre 1 d'Antoria continue, un nouveau cycle DKZverse commence.\n---\n🎯 **16 paliers de récompenses à débloquer ce mois**\n🥉 **TIER STARTER** (paliers 1-4, 1-20 votes)\nTrousseau du Vagabond : bandages, trousses, antibiotiques Terje\n🥈 **TIER MEDIC** (paliers 5-8, 35-100 votes)\nSoin avancé + Hunter Bag + lames de combat (Kukri SFP, nozhsurv)\n🥇 **TIER EQUIPMENT** (paliers 9-12, 130-230 votes)\nÉquipement hiver complet + fusils chevrotine (IZH43, MP133) + carapace hivernale complète\n🏆 **TIER LÉGENDAIRE** (paliers 13-15, 270-330 votes)\nWinchester70 + optique, trousse avancée Terje, kits complets, katana, Druzba\n🌟 **JACKPOT \"L'AUBE DES CHAPITRES\"** (palier 16, 360 votes)\n*Révélation in-game à la réclamation* ✨\nSet complet Stranik SFP + arme calibre 12 d'élite + arsenal médical premium + items confort RP mythique\n---\n⏱️ **Rappel** : 1 vote toutes les 2h sur top-serveurs.net\nMax atteignable : 12 votes/jour = **360 sur le mois**\n<@&1565343194479337472>",
+      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1588335688984567920"
+    },
     {
       "date": "30 Déc · 19h03",
       "channel": "annonces",
       "title": "🟢 **DARKZONE GENESYS — SERVEUR ONLINE**",
       "text": "**Antoria se réveille, et de nouveaux horizons s’ouvrent à vous !**\nMerci pour votre patience durant cette maintenance. Voici les dernières évolutions de votre univers.\n━━━━━━━━━━━━━━━━━━━━━━\n🔧 **MAINTENANCE & CORRECTIFS**\n• **QoL_AI :** correctif du conflit entre frameworks.\n• **Terje :** mise à jour des modules Core, StartScreen, Medicine, Skills et Compatibility-COT.\n━━━━━━━━━━━━━━━━━━━━━━\n⚓ **GHOSTZ BOATS v0.9.2 — À LA CONQUÊTE DES MERS**\nSix nouvelles embarcations rejoignent les eaux d'Antoria :\n• Grand chalutier de 32 mètres avec cinq cabines, cuisine et salle des machines.\n• Chalutier en bois aménagé.\n• Bateau de pêche hauturière.\n• Hovercraft de patrouille armé.\n• Hovercraft de transport.\n• Véhicule amphibie DUKW.\n**De nouvelles mécaniques de gameplay :**\n🎣 Filets de pêche fonctionnels.\n🧭 Navigation électronique et pilote automatique.\n🔐 Verrouillage des bateaux réservé au propriétaire et à son équipage (maintenir F sur une porte).\n⚡ Générateurs alimentant les équipements électriques à bord.\n🧺 Machines à laver réparant les vêtements et sèche-linge fonctionnels.\nPlusieurs corrections concernent également la maniabilité, les voiliers, les yachts et leurs équipements.\n━━━━━━━━━━━━━━━━━━━━━━\n🌊 **DE NOUVELLES PERSPECTIVES RP**\nPêche commerciale, transport maritime, expéditions insulaires, communautés flottantes, ravitaillement ou exploration de territoires isolés…\nLa mer ne sera plus simplement un obstacle. Elle devient un véritable territoire de jeu, de rencontres et d'opportunités.\n**À vous d'écrire la suite. À vous de reconquérir ce monde.**\nBon retour sur Antoria, les Darkzoners !\n— Le Staff DARKZONE GENESYS\n*La fin du monde n'était que le commencement de votre histoire.* <@&1565343194479337472>",
-      "image": "https://cdn.discordapp.com/attachments/1491114626560294963/1587893789618344089/6dd6ce96-cc6a-47db-bafa-1f58b7c67906.png?ex=6b374195&is=6b35f015&hm=972b019827ccd62a69729ad1e2bdcb604f2d47f52c00fd8fdc1dff295bbce172&",
+      "image": "https://cdn.discordapp.com/attachments/1491114626560294963/1587893789618344089/6dd6ce96-cc6a-47db-bafa-1f58b7c67906.png?ex=6b37ea55&is=6b3698d5&hm=fbdfad0adb4847e1e494dda5ec598af7f1e0c9a30389807df7a8af7d1942e6b9&",
       "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1587893790239105174"
     },
     {
@@ -66,13 +73,6 @@
       "title": "✅ Serveur ON — MAJ @InediaInfectedAI déployée 🧟",
       "text": "Pensez à relancer Steam si pas déjà fait.\nBon jeu et bon réveillon 🎄🍻<@&1565343194479337472>",
       "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1585662545501626522"
-    },
-    {
-      "date": "24 Déc · 14h57",
-      "channel": "annonces",
-      "title": "⚠️ Arrêt serveur dans 2 minutes pour MAJ mod @InediaInfectedAI 🧟",
-      "text": "Fixes memory leaks + animations zombies. Reco dans ~5 min.\n👉 Relancez Steam pour que le mod se mette à jour avant de reco  <@&1565343194479337472>",
-      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1585657686932856874"
     }
   ]
 }
