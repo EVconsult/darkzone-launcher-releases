@@ -1,7 +1,14 @@
 {
   "_comment": "Auto-généré par dkz-announcements depuis le Discord DARKZONE. Ne pas éditer à la main.",
-  "_updated": "2027-01-01T17:05:44.671Z",
+  "_updated": "2027-01-01T17:24:28.711Z",
   "items": [
+    {
+      "date": "01 Jan · 18h24",
+      "channel": "annonces",
+      "title": "<@&1565343194479337472>",
+      "text": "Arrêt en attente.",
+      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1588608852063027201"
+    },
     {
       "date": "01 Jan · 18h05",
       "channel": "annonces",
@@ -66,13 +73,6 @@
       "title": "@everyone ✅ **SERVEUR ON** 🟢",
       "text": "Désolé pour l'attente les survivants 🙏\nGrosse **MAJ QoL_AI** à digérer aujourd'hui — autant vous dire qu'elle m'a bien fait transpirer 😅 — et en bonus, un impératif boulot que je ne pouvais pas repousser (la Zone nourrit pas ses admins, faut bien).\n➡️ Tout est à jour, tout est aligné, le serveur tourne nickel\n➡️ **Pensez à relancer votre launcher** pour récupérer les mods à jour avant de reco\nPromis, ça ne se reproduira plus (ou disons… le moins possible 😉)\nMerci pour votre patience et votre compréhension, vous êtes des champions 🫡\n**Bon jeu à tous — et bonne survie** 🔥🎄\n— Le Staff DKZ <@&1565343194479337472>",
       "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1586457263059636357"
-    },
-    {
-      "date": "25 Déc · 09h34",
-      "channel": "annonces",
-      "title": "🧪 Test bot 25/12 09:35",
-      "text": "🧪 Test bot 25/12 09:35",
-      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1585938764910301195"
     }
   ]
 }
