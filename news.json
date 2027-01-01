@@ -1,7 +1,14 @@
 {
   "_comment": "Auto-généré par dkz-announcements depuis le Discord DARKZONE. Ne pas éditer à la main.",
-  "_updated": "2027-01-01T17:25:53.073Z",
+  "_updated": "2027-01-01T18:24:08.721Z",
   "items": [
+    {
+      "date": "01 Jan · 19h24",
+      "channel": "annonces",
+      "title": "<@&1565343194479337472> ⏸️ ARRÊT SERVEUR DANS 10 MINUTES",
+      "text": "Petite maintenance pour appliquer la MAJ du mod Ghost Boat\n➡️ Pensez à rejoindre un abri ou terminer votre action en cours\n🕐 Retour prévu dans ~15-20 min\nMerci de votre patience 🫡\n— Staff DKZ",
+      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1588623867478278256"
+    },
     {
       "date": "01 Jan · 18h24",
       "channel": "annonces",
@@ -28,7 +35,7 @@
       "channel": "annonces",
       "title": "🟢 **DARKZONE GENESYS — SERVEUR ONLINE**",
       "text": "**Antoria se réveille, et de nouveaux horizons s’ouvrent à vous !**\nMerci pour votre patience durant cette maintenance. Voici les dernières évolutions de votre univers.\n━━━━━━━━━━━━━━━━━━━━━━\n🔧 **MAINTENANCE & CORRECTIFS**\n• **QoL_AI :** correctif du conflit entre frameworks.\n• **Terje :** mise à jour des modules Core, StartScreen, Medicine, Skills et Compatibility-COT.\n━━━━━━━━━━━━━━━━━━━━━━\n⚓ **GHOSTZ BOATS v0.9.2 — À LA CONQUÊTE DES MERS**\nSix nouvelles embarcations rejoignent les eaux d'Antoria :\n• Grand chalutier de 32 mètres avec cinq cabines, cuisine et salle des machines.\n• Chalutier en bois aménagé.\n• Bateau de pêche hauturière.\n• Hovercraft de patrouille armé.\n• Hovercraft de transport.\n• Véhicule amphibie DUKW.\n**De nouvelles mécaniques de gameplay :**\n🎣 Filets de pêche fonctionnels.\n🧭 Navigation électronique et pilote automatique.\n🔐 Verrouillage des bateaux réservé au propriétaire et à son équipage (maintenir F sur une porte).\n⚡ Générateurs alimentant les équipements électriques à bord.\n🧺 Machines à laver réparant les vêtements et sèche-linge fonctionnels.\nPlusieurs corrections concernent également la maniabilité, les voiliers, les yachts et leurs équipements.\n━━━━━━━━━━━━━━━━━━━━━━\n🌊 **DE NOUVELLES PERSPECTIVES RP**\nPêche commerciale, transport maritime, expéditions insulaires, communautés flottantes, ravitaillement ou exploration de territoires isolés…\nLa mer ne sera plus simplement un obstacle. Elle devient un véritable territoire de jeu, de rencontres et d'opportunités.\n**À vous d'écrire la suite. À vous de reconquérir ce monde.**\nBon retour sur Antoria, les Darkzoners !\n— Le Staff DARKZONE GENESYS\n*La fin du monde n'était que le commencement de votre histoire.* <@&1565343194479337472>",
-      "image": "https://cdn.discordapp.com/attachments/1491114626560294963/1587893789618344089/6dd6ce96-cc6a-47db-bafa-1f58b7c67906.png?ex=6b389315&is=6b374195&hm=ec61c02325f21302130955df65f7e616ae0f32d0bff357b18285aea0375c314a&",
+      "image": "https://cdn.discordapp.com/attachments/1491114626560294963/1587893789618344089/6dd6ce96-cc6a-47db-bafa-1f58b7c67906.png?ex=6b393bd5&is=6b37ea55&hm=5bf01769eb91aa262b52db03de73d8896a8edf69d1a39405326f1c3e91f42701&",
       "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1587893790239105174"
     },
     {
@@ -66,13 +73,6 @@
       "title": "@everyone ✅ **SERVEUR ON** 🟢",
       "text": "Désolé pour l'attente les survivants 🙏\n➡️ Tout est à jour, tout est aligné, le serveur tourne nickel\n➡️ **Pensez à relancer votre launcher** pour récupérer les mods à jour avant de reco\nMerci pour votre patience et votre compréhension,\n**Bon jeu à tous — et bonne survie** 🔥\n— Le Staff DKZ <@&1565343194479337472>",
       "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1586690713645744314"
-    },
-    {
-      "date": "26 Déc · 19h54",
-      "channel": "annonces",
-      "title": "@everyone ✅ **SERVEUR ON** 🟢",
-      "text": "Désolé pour l'attente les survivants 🙏\nGrosse **MAJ QoL_AI** à digérer aujourd'hui — autant vous dire qu'elle m'a bien fait transpirer 😅 — et en bonus, un impératif boulot que je ne pouvais pas repousser (la Zone nourrit pas ses admins, faut bien).\n➡️ Tout est à jour, tout est aligné, le serveur tourne nickel\n➡️ **Pensez à relancer votre launcher** pour récupérer les mods à jour avant de reco\nPromis, ça ne se reproduira plus (ou disons… le moins possible 😉)\nMerci pour votre patience et votre compréhension, vous êtes des champions 🫡\n**Bon jeu à tous — et bonne survie** 🔥🎄\n— Le Staff DKZ <@&1565343194479337472>",
-      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1586457263059636357"
     }
   ]
 }
