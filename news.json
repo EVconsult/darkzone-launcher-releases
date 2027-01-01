@@ -1,7 +1,14 @@
 {
   "_comment": "Auto-généré par dkz-announcements depuis le Discord DARKZONE. Ne pas éditer à la main.",
-  "_updated": "2027-01-01T18:39:09.896Z",
+  "_updated": "2027-01-01T19:56:53.932Z",
   "items": [
+    {
+      "date": "01 Jan · 20h56",
+      "channel": "annonces",
+      "title": "<@&1565343194479337472> ⏸️ ARRÊT SERVEUR DANS 10 MINUTES",
+      "text": "Petite maintenance pour appliquer la MAJ du mod Ghost Boat\n➡️ Pensez à rejoindre un abri ou terminer votre action en cours\n🕐 Retour prévu dans ~10 min\nMerci de votre patience 🫡\n— Staff DKZ",
+      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1588647209937805495"
+    },
     {
       "date": "01 Jan · 19h39",
       "channel": "annonces",
@@ -66,13 +73,6 @@
       "title": "🚤 SERVEUR OK",
       "text": "Fermez et relancez le launcher DARKZONE pour vous reconnecter.\nBonne session 🫡\n<@&1565343194479337472>",
       "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1587248604030967869"
-    },
-    {
-      "date": "28 Déc · 21h06",
-      "channel": "annonces",
-      "title": "🚤 SERVEUR ON",
-      "text": "Le serveur est de nouveau up après une petite galère de ~45 min — un bot IA (QoL_AI) avait pris trop d'embonpoint et n'aimait plus le démarrage du serveur 😅 Tout est reparti clean, vous pouvez vous reconnecter !\nDésolé pour le dérangement en pleine soirée, on reste à l'écoute si vous voyez du louche en jeu.\nBonne session à tous 🫡\n— Staff DKZ  <@&1565343194479337472>",
-      "link": "https://discord.com/channels/1489175910551781436/1491114626560294963/1587199963769602244"
     }
   ]
 }
